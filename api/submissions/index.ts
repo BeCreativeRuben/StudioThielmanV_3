@@ -4,7 +4,14 @@ import { sendAiTalksInquiryEmails, sendGroupWorkshopSignupEmails, sendSubmission
 import { INTEREST_LIST_SOURCES, parseGroupWorkshopSignup } from '../../server/services/groupWorkshopEmailTemplates.js'
 import { parseAiTalkInquiry } from '../../server/services/aiTalksEmailTemplates.js'
 import { requireAuth } from '../_utils/auth.js'
-import { applyCors, clientIp, isHoneypotFilled, rateLimit } from '../_utils/http.js'
+import {
+  applyCors,
+  clientIp,
+  isHoneypotFilled,
+  isAllowedSubmissionStatus,
+  parsePagination,
+  rateLimit,
+} from '../_utils/http.js'
 
 // Initialize database (PostgreSQL - idempotent, safe to call multiple times)
 let dbInitPromise: Promise<void> | null = null
@@ -45,7 +52,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     if (req.method === 'POST') {
       try {
         const ip = clientIp(req)
-        if (!rateLimit(`submissions:${ip}`, 10, 10 * 60 * 1000)) {
+        if (!(await rateLimit(`submissions:${ip}`, 10, 10 * 60 * 1000))) {
           return res.status(429).json({ error: 'Too many requests. Try again later.' })
         }
 
@@ -186,18 +193,26 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
         const user = requireAuth(req.headers.authorization, res)
         if (!user) return // Response already sent
 
-        const { status, limit = 100, offset = 0 } = req.query
+        const { status } = req.query
+        const pagination = parsePagination(req.query.limit, req.query.offset)
+        if (!pagination) {
+          return res.status(400).json({ error: 'Invalid limit or offset' })
+        }
 
         let query = 'SELECT * FROM submissions'
         const params: any[] = []
 
-        if (status) {
+        if (status !== undefined && status !== '') {
+          const statusValue = Array.isArray(status) ? status[0] : status
+          if (!isAllowedSubmissionStatus(statusValue)) {
+            return res.status(400).json({ error: 'Invalid status filter' })
+          }
           query += ' WHERE status = ?'
-          params.push(status)
+          params.push(statusValue)
         }
 
         query += ' ORDER BY submittedAt DESC LIMIT ? OFFSET ?'
-        params.push(parseInt(limit as string), parseInt(offset as string))
+        params.push(pagination.limit, pagination.offset)
 
         const submissions = await dbAll(query, params)
 

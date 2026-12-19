@@ -215,12 +215,16 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   applyCors(req, res)
   res.setHeader('Cache-Control', 'no-store')
 
+  if (req.method === 'OPTIONS') {
+    return res.status(204).end()
+  }
+
   if (req.method !== 'POST') {
-    res.setHeader('Allow', 'POST')
+    res.setHeader('Allow', 'POST, OPTIONS')
     return res.status(405).json({ error: 'Method not allowed' })
   }
 
-  if (!rateLimit(`waitlist:${clientIp(req)}`, 8, 15 * 60 * 1000)) {
+  if (!(await rateLimit(`waitlist:${clientIp(req)}`, 8, 15 * 60 * 1000))) {
     return res.status(429).json({ error: 'Too many requests. Try again later.' })
   }
 

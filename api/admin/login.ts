@@ -37,7 +37,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   }
 
   const ip = clientIp(req)
-  if (!rateLimit(`admin-login:${ip}`, 8, 15 * 60 * 1000)) {
+  if (!(await rateLimit(`admin-login:${ip}`, 8, 15 * 60 * 1000))) {
     return res.status(429).json({ error: 'Too many attempts. Try again later.' })
   }
 

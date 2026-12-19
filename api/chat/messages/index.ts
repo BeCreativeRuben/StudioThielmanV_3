@@ -3,7 +3,7 @@ import { initializeDatabase, dbRun, dbAll } from '../../../server/database/postg
 import { requireAuth } from '../../_utils/auth.js'
 import { sendChatMessageNotification } from '../../../server/services/emailService.js'
 import { randomUUID } from 'crypto'
-import { applyCors, clientIp, isHoneypotFilled, rateLimit } from '../../_utils/http.js'
+import { applyCors, clientIp, isHoneypotFilled, parsePagination, rateLimit } from '../../_utils/http.js'
 
 let dbInitPromise: Promise<void> | null = null
 
@@ -38,14 +38,17 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
 
   if (req.method === 'POST') {
     try {
-      if (!rateLimit(`chat:${clientIp(req)}`, 10, 10 * 60 * 1000)) {
+      if (!(await rateLimit(`chat:${clientIp(req)}`, 10, 10 * 60 * 1000))) {
         return res.status(429).json({ error: 'Too many requests. Try again later.' })
       }
 
       const { sessionId, userName, userEmail, message, locale, website } = req.body
 
       if (isHoneypotFilled(website)) {
-        return res.status(201).json({ success: true, sessionId: sessionId || randomUUID() })
+        return res.status(201).json({
+          success: true,
+          sessionId: typeof sessionId === 'string' && sessionId.length <= 64 ? sessionId : randomUUID(),
+        })
       }
 
       if (typeof message !== 'string' || !message.trim()) {
@@ -54,9 +57,12 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
       if (message.length > 4000 || (typeof userName === 'string' && userName.length > 200) || (typeof userEmail === 'string' && userEmail.length > 254)) {
         return res.status(400).json({ error: 'A field is too long' })
       }
+      if (sessionId !== undefined && sessionId !== null && (typeof sessionId !== 'string' || sessionId.length > 64)) {
+        return res.status(400).json({ error: 'Invalid sessionId' })
+      }
 
       // Generate sessionId if not provided
-      const finalSessionId = sessionId || randomUUID()
+      const finalSessionId = typeof sessionId === 'string' && sessionId ? sessionId : randomUUID()
 
       // Insert message
       const result = await dbRun(
@@ -106,11 +112,14 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
       const user = requireAuth(req.headers.authorization, res)
       if (!user) return // Response already sent
 
-      const { limit = 100, offset = 0 } = req.query
+      const pagination = parsePagination(req.query.limit, req.query.offset)
+      if (!pagination) {
+        return res.status(400).json({ error: 'Invalid limit or offset' })
+      }
 
       const messages = await dbAll(
         'SELECT * FROM chat_messages ORDER BY sentAt DESC LIMIT ? OFFSET ?',
-        [parseInt(limit as string), parseInt(offset as string)]
+        [pagination.limit, pagination.offset]
       )
 
       return res.json(messages)

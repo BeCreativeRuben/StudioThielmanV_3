@@ -5,7 +5,7 @@ import {
   sendSubmissionNotification,
 } from '../../server/services/emailService.js'
 import { requireAuth } from '../_utils/auth.js'
-import { applyCors } from '../_utils/http.js'
+import { applyCors, clientIp, rateLimit } from '../_utils/http.js'
 
 export default async function handler(req: VercelRequest, res: VercelResponse) {
   applyCors(req, res)
@@ -27,6 +27,10 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   }
 
   if (req.method === 'POST') {
+    if (!(await rateLimit(`admin-email-health:${clientIp(req)}`, 5, 15 * 60 * 1000))) {
+      return res.status(429).json({ error: 'Too many requests. Try again later.' })
+    }
+
     if (!isResendConfigured()) {
       return res.status(503).json({
         error: 'Resend not configured',
@@ -53,9 +57,9 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
         resend: getResendConfigStatus(),
       })
     } catch (error: any) {
+      console.error('Email health check failed:', error)
       return res.status(500).json({
         error: 'Test email failed',
-        message: error?.message || 'Unknown error',
         resend: getResendConfigStatus(),
       })
     }
