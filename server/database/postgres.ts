@@ -10,8 +10,7 @@ function getPool(): Pool {
     
     if (!connectionString) {
       const error = new Error('POSTGRES_URL or DATABASE_URL environment variable is required')
-      console.error('Database connection error:', error.message)
-      console.error('Available env vars:', Object.keys(process.env).filter(k => k.includes('POSTGRES') || k.includes('DATABASE')))
+      console.error('Database connection error: POSTGRES_URL / DATABASE_URL is not set')
       throw error
     }
     

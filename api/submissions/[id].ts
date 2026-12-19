@@ -1,7 +1,12 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node'
 import { initializeDatabase, dbGet, dbRun } from '../../server/database/postgres.js'
 import { requireAuth } from '../_utils/auth.js'
-import { applyCors } from '../_utils/http.js'
+import {
+  applyCors,
+  clampString,
+  isAllowedSubmissionStatus,
+  parsePositiveIntId,
+} from '../_utils/http.js'
 
 let dbInitPromise: Promise<void> | null = null
 
@@ -30,7 +35,10 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     return res.status(500).json({ error: 'Database initialization failed' })
   }
 
-  const { id } = req.query
+  const id = parsePositiveIntId(req.query.id)
+  if (!id) {
+    return res.status(400).json({ error: 'Invalid submission id' })
+  }
 
   // Check authentication
   const user = requireAuth(req.headers.authorization, res)
@@ -58,19 +66,28 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
       const updates: string[] = []
       const params: any[] = []
 
-      if (status) {
+      if (status !== undefined && status !== null && status !== '') {
+        if (!isAllowedSubmissionStatus(status)) {
+          return res.status(400).json({ error: 'Invalid status' })
+        }
         updates.push('status = ?')
         params.push(status)
       }
 
       if (notes !== undefined) {
+        if (notes !== null && typeof notes !== 'string') {
+          return res.status(400).json({ error: 'Invalid notes' })
+        }
         updates.push('notes = ?')
-        params.push(notes)
+        params.push(notes === null ? null : clampString(notes, 5000) ?? '')
       }
 
       if (internalNotes !== undefined) {
+        if (internalNotes !== null && typeof internalNotes !== 'string') {
+          return res.status(400).json({ error: 'Invalid internalNotes' })
+        }
         updates.push('internalNotes = ?')
-        params.push(internalNotes)
+        params.push(internalNotes === null ? null : clampString(internalNotes, 5000) ?? '')
       }
 
       if (updates.length === 0) {
