@@ -156,12 +156,12 @@ export const nlBEMessages = {
       '/ai-talks': {
         title: 'AI-lezing voor bedrijven',
         description:
-          'AI-workshops en lezingen: hands-on vanaf €500, 1:1 €1.000 excl. btw met huiswerk vóór dag 2, keynotes vanaf €450. Open groepsles via interesselijst.',
+          'AI-workshops en lezingen: hands-on vanaf €500, 1:1 €1.000 excl. btw met huiswerk vóór dag 2, keynotes vanaf €450. Gratis open groepsworkshop op 10 januari 2027.',
       },
       '/group-workshop': {
-        title: 'AI-groepsworkshop: schrijf je in op de interesselijst',
+        title: 'Gratis AI-groepsworkshop 10 jan 2027',
         description:
-          'AI-groepsworkshop met Ruben Thielman. Eén mail zodra datum en locatie vastliggen.',
+          'Gratis hands-on AI-groepsworkshop op zondag 10 januari 2027 bij TheAntwerpPianist, Antwerpen. Voor wie al met AI werkt. Max. 25 plaatsen. Schrijf je in.',
       },
       '/ai-masterclass': {
         title: 'Masterclass AI: schrijf je in op de interesselijst',

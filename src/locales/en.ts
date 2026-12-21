@@ -156,12 +156,12 @@ export const enMessages = {
       '/ai-talks': {
         title: 'AI workshops and talks',
         description:
-          'Hands-on workshops from €500, 1:1 two days at €1,000 excl. VAT with homework before day 2, talks from €450. Open group class by interest.',
+          'Hands-on workshops from €500, 1:1 two days at €1,000 excl. VAT with homework before day 2, talks from €450. Free open group workshop on 10 January 2027.',
       },
       '/group-workshop': {
-        title: 'Group AI Workshop: Join the Interest List',
+        title: 'Free AI group workshop 10 Jan 2027',
         description:
-          'Group AI workshop interest list with Ruben Thielman. One email when the date and location are set.',
+          'Free hands-on AI group workshop on Sunday 10 January 2027 at TheAntwerpPianist, Antwerp. For people who already use AI. Max. 25 spots. Register now.',
       },
       '/ai-masterclass': {
         title: 'AI Masterclass: Join the Interest List',

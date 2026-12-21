@@ -8,7 +8,8 @@
 - In-company AI training for businesses (on location, hands-on).
 - AI talks and workshops for companies and schools (AI-lezing voor bedrijven).
 - 1:1 AI build days.
-- Open group workshop and AI masterclass: interest lists only. Date, location and price are not published yet. One email goes out when the date and location are set.
+- Free open AI group workshop: Sunday 10 January 2027 at TheAntwerpPianist, Antwerp (workshop 14:00–~16:30, networking until 17:45). For people who already use AI. Max. 25 spots. Register at /group-workshop.
+- AI masterclass: interest list only (same day as the group workshop). One email goes out when details are confirmed.
 
 ## Website packages
 
@@ -57,7 +58,7 @@ Pereboomsteenweg 49, 9180 Lokeren · +32 493 50 56 41 · info@studiothielman.com
 - AI workshops and talks: https://studiothielman.com/ai-talks (NL: https://studiothielman.com/nl/ai-talks)
 - Hands-on workshop: https://studiothielman.com/ai-talks#hands-on (NL: https://studiothielman.com/nl/ai-talks#hands-on)
 - 1:1 AI track: https://studiothielman.com/ai-talks#one-on-one (NL: https://studiothielman.com/nl/ai-talks#one-on-one)
-- Group workshop interest list: https://studiothielman.com/group-workshop (NL: https://studiothielman.com/nl/groepsworkshop)
+- Free AI group workshop (10 Jan 2027): https://studiothielman.com/group-workshop (NL: https://studiothielman.com/nl/groepsworkshop)
 - AI masterclass interest list: https://studiothielman.com/ai-masterclass (NL: https://studiothielman.com/nl/masterclass-ai)
 
 ## FAQ

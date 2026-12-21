@@ -622,7 +622,7 @@ export default function Admin() {
                     <option value="all">All types</option>
                     <option value="leads">Website leads</option>
                     <option value="ai-talks">AI talks requests</option>
-                    <option value="group-workshop-waitlist">Groepsworkshop interesselijst</option>
+                    <option value="group-workshop-waitlist">Groepsworkshop inschrijving</option>
                     <option value="masterclass-waitlist">Masterclass AI interesselijst</option>
                   </select>
                 </div>
@@ -693,7 +693,7 @@ export default function Admin() {
                           </td>
                           <td className="px-6 py-4 whitespace-nowrap">
                             <span className={`px-3 py-1 rounded-full text-xs font-medium ${submission.package === 'group-workshop-waitlist' ? 'bg-purple-100 text-purple-800' : submission.package === 'masterclass-waitlist' ? 'bg-amber-100 text-amber-900' : 'bg-cta/10 text-cta'}`}>
-                              {submission.package === 'group-workshop-waitlist' ? 'Interesselijst groepsworkshop' : submission.package === 'masterclass-waitlist' ? 'Interesselijst masterclass AI' : submission.package}
+                              {submission.package === 'group-workshop-waitlist' ? 'Inschrijving groepsworkshop' : submission.package === 'masterclass-waitlist' ? 'Interesselijst masterclass AI' : submission.package}
                             </span>
                           </td>
                           <td className="px-6 py-4 whitespace-nowrap">

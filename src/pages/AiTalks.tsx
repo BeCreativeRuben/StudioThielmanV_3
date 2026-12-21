@@ -47,7 +47,7 @@ export default function AiTalks() {
     setTimeout(() => scrollToSection('request'), 0)
   }
 
-  const groupListHref = '/nl/groepsworkshop'
+  const groupListHref = localizedPath('/group-workshop')
   const pageUrl = `${SITE_URL}${localizedPath('/ai-talks')}`
   const inLanguage = locale === 'nl-BE' ? 'nl-BE' : 'en'
 

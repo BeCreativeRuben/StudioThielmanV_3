@@ -9,9 +9,9 @@ export const masterclassNl: InterestListContent = {
   hero: {
     eyebrow: 'Masterclass AI · interesselijst',
     title: 'Masterclass AI: de volgende stap',
-    nextLevel: 'Is de groepsworkshop niet voor u? Denkt u dat u al verder staat? Zet dan de volgende stap: de masterclass AI.',
+    nextLevel: 'Wil je nog dieper gaan — agents, MCP, API’s? Zet dan de volgende stap: de masterclass AI.',
     pitch:
-      'Een verdiepende sessie in groep voor wie al veel met AI werkt. Op dezelfde dag als de groepsworkshop, datum volgt. Vlot om in te stappen, met genoeg diepgang voor gevorderden.',
+      'Een verdiepende sessie in groep voor wie al veel met AI werkt. Op dezelfde dag als de groepsworkshop (zondag 10 januari 2027). Vlot om in te stappen, met genoeg diepgang voor gevorderden.',
   },
   promise: {
     title: 'Zo werkt het',
@@ -61,8 +61,8 @@ export const masterclassNl: InterestListContent = {
     cta: 'bekijk AI-lezingen & workshops op maat',
   },
   backLink: {
-    text: 'Liever eerst instappen?',
-    cta: 'Bekijk de groepsworkshop',
+    text: 'Liever de open groepsworkshop?',
+    cta: 'Bekijk de groepsworkshop van 10 januari',
     to: '/group-workshop',
   },
 }

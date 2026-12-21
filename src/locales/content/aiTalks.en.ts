@@ -65,7 +65,7 @@ export const aiTalksEn = {
         formats: 'Open evening session · 1:1',
       },
     ],
-    enthusiastsNote: 'Open group session? Join the waitlist',
+    enthusiastsNote: 'Open group workshop? Register (10 Jan 2027)',
     developersNote: 'Developers who want agents in their codebase: ask for the technical edition.',
   },
   themes: {
@@ -228,10 +228,10 @@ export const aiTalksEn = {
       cta: 'Request the 1:1 track',
     },
     groupClass: {
-      badge: 'Coming soon',
+      badge: 'Free · 10 Jan 2027',
       title: 'Open group class',
-      text: 'An open session for people who want to join without organising an in-company workshop. There is no date yet — we only plan one once enough people have signed up. The interest list is no commitment. We email you when a date is set.',
-      cta: 'Join the interest list',
+      text: 'Free hands-on AI group workshop on Sunday 10 January 2027 at TheAntwerpPianist in Antwerp (14:00–~16:30, then networking until 17:45). For people who already use AI and want the next step — max. 25 spots.',
+      cta: 'Register for 10 January',
     },
     extras: [
       {
@@ -241,7 +241,7 @@ export const aiTalksEn = {
         to: '#request',
       },
     ],
-    groupWorkshopLink: { text: 'On your own, not with a company or school?', cta: 'Join the interest list for the open group workshop' },
+    groupWorkshopLink: { text: 'On your own, not with a company or school?', cta: 'Register for the free group workshop on 10 January 2027' },
     note: 'Prices are indicative starting prices. Travel outside Flanders and very large groups are quoted separately.',
   },
   process: {
@@ -310,7 +310,7 @@ export const aiTalksEn = {
       },
       {
         question: 'When is the open group class?',
-        answer: 'There is no date yet. It is an open session, not an in-company workshop, and we only plan a date once enough people join the interest list. Signing up is no commitment. We email you when a date is set.',
+        answer: 'Sunday 10 January 2027 at TheAntwerpPianist in Antwerp. Workshop from 14:00 to ~16:30, then networking until 17:45 (venue access 14:00–18:00). Free, max. 25 spots. For people who already use AI. Register on the group workshop page.',
       },
       {
         question: 'What is the difference between an AI talk and an AI workshop?',
@@ -409,7 +409,7 @@ export const aiTalksEn = {
     courseLocation: 'On location at the client (Flanders, Brussels, the Netherlands)',
     serviceName: 'AI talks & workshops',
     serviceDescription:
-      'Lectures, keynotes and hands-on workshops on frontier AI, plus a two-day 1:1 track (€1,000 excl. VAT, homework before day 2) and an open group class once enough people sign up. By Ruben Thielman.',
+      'Lectures, keynotes and hands-on workshops on frontier AI, plus a two-day 1:1 track (€1,000 excl. VAT, homework before day 2) and a free open group workshop on 10 January 2027 in Antwerp. By Ruben Thielman.',
     breadcrumbHome: 'Home',
     breadcrumbPage: 'AI talks & workshops',
   },

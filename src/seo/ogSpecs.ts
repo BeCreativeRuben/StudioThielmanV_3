@@ -17,7 +17,7 @@ const LABELS: Record<string, { en: string; nl: string }> = {
   'workshops-incompany': { en: 'AI workshops · in-company', nl: 'AI-workshops · incompany' },
   'workshops-1-1': { en: 'AI workshops · 1:1', nl: 'AI-workshops · 1:1' },
   'ai-talks': { en: 'AI talks & workshops', nl: 'AI-lezingen & workshops' },
-  'group-workshop': { en: 'Group workshop · interest list', nl: 'Groepsworkshop · interesselijst' },
+  'group-workshop': { en: 'Group workshop · 10 Jan 2027', nl: 'Groepsworkshop · 10 jan 2027' },
   'ai-masterclass': { en: 'AI masterclass · interest list', nl: 'Masterclass AI · interesselijst' },
   privacy: { en: 'Privacy policy', nl: 'Privacy' },
   terms: { en: 'Terms of service', nl: 'Voorwaarden' },

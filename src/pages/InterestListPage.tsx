@@ -12,6 +12,8 @@ import type { InterestListContent } from '../locales/content/interestList.types'
 
 const logoImage = '/images/ai-talks/st-mark-light.png'
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/
+const AI_USE_MAX = 500
+const AI_USE_MIN = 3
 
 export type InterestListKind = 'group-workshop' | 'masterclass'
 
@@ -29,9 +31,9 @@ export const INTEREST_LISTS: Record<InterestListKind, KindConfig> = {
   'group-workshop': {
     path: '/group-workshop',
     source: 'group-workshop-waitlist',
-    businessName: 'Groepsworkshop interesselijst',
-    description: 'Interesselijst AI-groepsworkshop',
-    listLabel: 'Interesselijst groepsworkshop',
+    businessName: 'Groepsworkshop inschrijving',
+    description: 'Inschrijving AI-groepsworkshop 10 jan 2027',
+    listLabel: 'Inschrijving groepsworkshop 10 jan 2027',
     rolePrefix: 'Ik ben',
     content: (m) => m.groupWorkshop,
   },
@@ -56,24 +58,47 @@ function WaitlistForm({ kind }: { kind: InterestListKind }) {
   const cfg = INTEREST_LISTS[kind]
   const g = cfg.content(messages)
   const f = g.form
+  const asksAiUse = Boolean(f.aiUse)
   const [email, setEmail] = useState('')
   const [firstName, setFirstName] = useState('')
   const [role, setRole] = useState('')
+  const [aiUse, setAiUse] = useState('')
   const [hp, setHp] = useState('')
   const [emailError, setEmailError] = useState(false)
+  const [aiUseError, setAiUseError] = useState(false)
   const [status, setStatus] = useState<'idle' | 'submitting' | 'success' | 'error'>('idle')
 
   const submit = async (e: React.FormEvent) => {
     e.preventDefault()
     const trimmed = email.trim()
+    const aiUseTrimmed = aiUse.trim()
+    let invalid = false
     if (!EMAIL_REGEX.test(trimmed)) {
       setEmailError(true)
-      document.getElementById('gw-email')?.focus()
+      invalid = true
+    }
+    if (asksAiUse && aiUseTrimmed.length < AI_USE_MIN) {
+      setAiUseError(true)
+      invalid = true
+    }
+    if (invalid) {
+      if (!EMAIL_REGEX.test(trimmed)) document.getElementById('gw-email')?.focus()
+      else document.getElementById('gw-ai-use')?.focus()
       return
     }
     setStatus('submitting')
     const roleLabel = f.roleOptions.find((o) => o.value === role && o.value)?.label || ''
     const lang = locale === 'nl-BE' ? 'NL' : 'EN'
+    const aiUseClipped = aiUseTrimmed.slice(0, AI_USE_MAX)
+    const packageOther = [
+      cfg.listLabel,
+      roleLabel && `${cfg.rolePrefix}: ${roleLabel}`,
+      `Taal: ${lang}`,
+      aiUseClipped && `Waarvoor AI: ${aiUseClipped}`,
+    ]
+      .filter(Boolean)
+      .join(' · ')
+      .slice(0, 2000)
     try {
       const res = await fetch('/api/submissions', {
         method: 'POST',
@@ -85,7 +110,7 @@ function WaitlistForm({ kind }: { kind: InterestListKind }) {
           phone: '-',
           businessDescription: cfg.description,
           package: cfg.source,
-          packageOther: [cfg.listLabel, roleLabel && `${cfg.rolePrefix}: ${roleLabel}`, `Taal: ${lang}`].filter(Boolean).join(' · '),
+          packageOther,
           hasExistingWebsite: 'no',
           existingWebsiteUrl: '',
           source: cfg.source,
@@ -94,6 +119,7 @@ function WaitlistForm({ kind }: { kind: InterestListKind }) {
             firstName: firstName.trim(),
             role,
             roleLabel,
+            aiUse: aiUseClipped,
             language: locale === 'nl-BE' ? 'nl-BE' : 'en',
             pageUrl: window.location.href.split(/[?#]/)[0],
           },
@@ -160,6 +186,30 @@ function WaitlistForm({ kind }: { kind: InterestListKind }) {
           </select>
         </label>
       </div>
+      {asksAiUse && (
+        <label className="block">
+          <span className="block font-mono text-xs uppercase tracking-[0.15em] text-white/70 mb-2">{f.aiUse}</span>
+          {f.aiUseHint && <span className="block text-sm text-white/55 mb-2 leading-snug">{f.aiUseHint}</span>}
+          <textarea
+            id="gw-ai-use"
+            name="ai-use"
+            required
+            rows={3}
+            maxLength={AI_USE_MAX}
+            aria-invalid={aiUseError || undefined}
+            aria-describedby={aiUseError ? 'gw-ai-use-error' : undefined}
+            className={`${inputClass(aiUseError)} min-h-[5.5rem] resize-y`}
+            value={aiUse}
+            onChange={(e) => {
+              setAiUse(e.target.value)
+              if (aiUseError) setAiUseError(false)
+              if (status === 'error') setStatus('idle')
+            }}
+            placeholder={f.aiUsePlaceholder}
+          />
+          {aiUseError && <span id="gw-ai-use-error" className="mt-1 block text-sm text-red-300">{f.errorAiUse}</span>}
+        </label>
+      )}
       {/* Honeypot: hidden from people and assistive tech */}
       <div aria-hidden="true" className="absolute -left-[9999px] w-px h-px overflow-hidden">
         <label>
@@ -187,7 +237,7 @@ function WaitlistForm({ kind }: { kind: InterestListKind }) {
   )
 }
 
-/** Standalone interest-list page in the AI talks shell (group workshop, AI masterclass). */
+/** Standalone interest-list / registration page in the AI talks shell (group workshop, AI masterclass). */
 export default function InterestListPage({ kind }: { kind: InterestListKind }) {
   const { locale, messages, localizedPath, t } = useLocale()
   const cfg = INTEREST_LISTS[kind]
@@ -196,28 +246,69 @@ export default function InterestListPage({ kind }: { kind: InterestListKind }) {
   useEffect(() => setMounted(true), [])
 
   const pageUrl = `${SITE_URL}${localizedPath(cfg.path)}`
+  const event = g.event
+  const graphNodes: Record<string, unknown>[] = [
+    {
+      '@type': 'WebPage',
+      '@id': `${pageUrl}#webpage`,
+      url: pageUrl,
+      name: g.hero.title,
+      description: g.hero.pitch,
+      inLanguage: locale === 'nl-BE' ? 'nl-BE' : 'en',
+      isPartOf: { '@type': 'WebSite', name: SITE_NAME, url: SITE_URL },
+      about: { '@id': `${SITE_URL}/#ruben-thielman` },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: SITE_NAME, item: `${SITE_URL}${localizedPath('/')}` },
+        { '@type': 'ListItem', position: 2, name: messages.aiTalks.shell.brandTag, item: `${SITE_URL}${localizedPath('/ai-talks')}` },
+        { '@type': 'ListItem', position: 3, name: g.hero.title, item: pageUrl },
+      ],
+    },
+  ]
+
+  if (event?.startDate && event.endDate) {
+    graphNodes.push({
+      '@type': 'Event',
+      '@id': `${pageUrl}#event`,
+      name: g.hero.title,
+      description: [g.hero.nextLevel, g.hero.pitch].filter(Boolean).join(' '),
+      startDate: event.startDate,
+      endDate: event.endDate,
+      eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+      eventStatus: 'https://schema.org/EventScheduled',
+      isAccessibleForFree: event.isFree ?? true,
+      maximumAttendeeCapacity: event.maxCapacity,
+      image: `${SITE_URL}/images/ai-talks/ruben-thielman-ai-workshop-groep-1600.webp`,
+      location: {
+        '@type': 'Place',
+        name: event.locationName || 'TheAntwerpPianist',
+        address: {
+          '@type': 'PostalAddress',
+          addressLocality: event.locationLocality || 'Antwerpen',
+          addressCountry: 'BE',
+        },
+      },
+      organizer: {
+        '@type': 'Organization',
+        name: SITE_NAME,
+        url: SITE_URL,
+      },
+      performer: { '@id': `${SITE_URL}/#ruben-thielman` },
+      offers: {
+        '@type': 'Offer',
+        price: '0',
+        priceCurrency: 'EUR',
+        availability: 'https://schema.org/InStock',
+        url: pageUrl,
+      },
+    })
+  }
+
   const graphLd = {
     '@context': 'https://schema.org',
-    '@graph': [
-      {
-        '@type': 'WebPage',
-        '@id': `${pageUrl}#webpage`,
-        url: pageUrl,
-        name: g.hero.title,
-        description: g.hero.pitch,
-        inLanguage: locale === 'nl-BE' ? 'nl-BE' : 'en',
-        isPartOf: { '@type': 'WebSite', name: SITE_NAME, url: SITE_URL },
-        about: { '@id': `${SITE_URL}/#ruben-thielman` },
-      },
-      {
-        '@type': 'BreadcrumbList',
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: SITE_NAME, item: `${SITE_URL}${localizedPath('/')}` },
-          { '@type': 'ListItem', position: 2, name: messages.aiTalks.shell.brandTag, item: `${SITE_URL}${localizedPath('/ai-talks')}` },
-          { '@type': 'ListItem', position: 3, name: g.hero.title, item: pageUrl },
-        ],
-      },
-    ],
+    '@graph': graphNodes,
   }
 
   const scrollToForm = () => {
@@ -278,6 +369,17 @@ export default function InterestListPage({ kind }: { kind: InterestListKind }) {
                 </p>
               )}
               <p className="text-[15px] sm:text-lg text-white/75 leading-relaxed">{g.hero.pitch}</p>
+              {event && (
+                <dl className="mt-5 sm:mt-6 space-y-2.5 border-t border-white/10 pt-5">
+                  <div className="font-mono text-[11px] sm:text-xs uppercase tracking-[0.25em] text-white/60 mb-3">{event.label}</div>
+                  {event.details.map((d) => (
+                    <div key={d.label} className="grid grid-cols-[7.5rem_1fr] sm:grid-cols-[9rem_1fr] gap-x-3 gap-y-0.5 text-[15px] sm:text-base leading-snug">
+                      <dt className="font-mono text-xs uppercase tracking-[0.12em] text-white/50 pt-0.5">{d.label}</dt>
+                      <dd className="text-white/90">{d.value}</dd>
+                    </div>
+                  ))}
+                </dl>
+              )}
               {g.backLink && (
                 <p className="mt-3 text-sm text-white/55">
                   {g.backLink.text}{' '}
@@ -295,7 +397,7 @@ export default function InterestListPage({ kind }: { kind: InterestListKind }) {
                   <span className="h-2 w-2 rounded-full bg-white/25" aria-hidden="true" />
                   <span className="h-2 w-2 rounded-full bg-white/25" aria-hidden="true" />
                   <span className="h-2 w-2 rounded-full bg-white/25" aria-hidden="true" />
-                  <span className="ml-2 font-mono text-[11px] text-white/60">$ join --interest-list</span>
+                  <span className="ml-2 font-mono text-[11px] text-white/60">{g.form.cliHint || '$ join --interest-list'}</span>
                 </div>
                 <div className="mx-4 sm:mx-7 mt-4 sm:mt-7 rounded-xl border border-white/25 bg-white/[0.06] p-3.5 sm:p-5">
                   <p className="font-mono text-xs uppercase tracking-[0.18em] text-white/70 mb-2">{g.promise.title}</p>
