@@ -161,7 +161,7 @@ export const nlBEMessages = {
       '/group-workshop': {
         title: 'Gratis AI-groepsworkshop 10 jan 2027',
         description:
-          'Gratis hands-on AI-groepsworkshop op zondag 10 januari 2027 bij TheAntwerpPianist, Antwerpen. Voor wie al met AI werkt. Max. 25 plaatsen. Schrijf je in.',
+          'Gratis hands-on AI-groepsworkshop op 10 januari 2027 bij TheAntwerpPianist, Lijnwaadmarkt 3, 2000 Antwerpen. Voor wie al met AI werkt. Schrijf je in.',
       },
       '/ai-masterclass': {
         title: 'Masterclass AI: schrijf je in op de interesselijst',

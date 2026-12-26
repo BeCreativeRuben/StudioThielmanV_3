@@ -18,7 +18,7 @@ export const groupWorkshopEn: InterestListContent = {
     label: 'DETAILS',
     details: [
       { label: 'Date', value: 'Sunday 10 January 2027' },
-      { label: 'Venue', value: 'TheAntwerpPianist, Antwerp (venue access 14:00–18:00)' },
+      { label: 'Venue', value: 'TheAntwerpPianist, Lijnwaadmarkt 3, 2000 Antwerp (venue access 14:00–18:00)' },
       { label: 'Schedule', value: 'Workshop 14:00 – ~16:30, then networking until 17:45' },
       { label: 'Price', value: 'Free' },
       { label: 'Capacity', value: 'Max. 25 spots' },
@@ -26,6 +26,8 @@ export const groupWorkshopEn: InterestListContent = {
     startDate: '2027-01-10T14:00:00+01:00',
     endDate: '2027-01-10T17:45:00+01:00',
     locationName: 'TheAntwerpPianist',
+    locationStreet: 'Lijnwaadmarkt 3',
+    locationPostalCode: '2000',
     locationLocality: 'Antwerp',
     isFree: true,
     maxCapacity: 25,
@@ -77,7 +79,7 @@ export const groupWorkshopEn: InterestListContent = {
     errorSubmit: 'Something went wrong and you are not registered yet. Try again, or email',
     successTitle: 'You are registered.',
     successText:
-      'See you on Sunday 10 January 2027 in Antwerp. A confirmation is on its way to your inbox.',
+      'See you on Sunday 10 January 2027 at TheAntwerpPianist, Lijnwaadmarkt 3, 2000 Antwerp. A confirmation is on its way to your inbox.',
   },
   talksLink: {
     text: 'For companies or schools:',

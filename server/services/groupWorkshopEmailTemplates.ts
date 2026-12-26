@@ -49,7 +49,7 @@ const NOTIFY = {
     list: 'inschrijving groepsworkshop',
     badge: 'Inschrijving groepsworkshop',
     intro:
-      'Er schreef iemand in voor de gratis AI-groepsworkshop op zondag 10 januari 2027 (TheAntwerpPianist, Antwerpen). Je vindt alle inschrijvingen in admin (filter: Groepsworkshop inschrijving).',
+      'Er schreef iemand in voor de gratis AI-groepsworkshop op zondag 10 januari 2027 (TheAntwerpPianist, Lijnwaadmarkt 3, 2000 Antwerpen). Je vindt alle inschrijvingen in admin (filter: Groepsworkshop inschrijving).',
     roleLabel: 'Ik ben',
     promiseNote:
       'Beloofd aan de inschrijver: bevestiging van de workshop op 10 januari 2027, verder niets. Niet toevoegen aan een nieuwsbrief.',
@@ -105,7 +105,7 @@ const COPY_GW = {
     thanks: 'Bedankt voor je inschrijving voor de hands-on AI-groepsworkshop.',
     promiseTitle: 'De details',
     promise:
-      '<strong>Zondag 10 januari 2027</strong> · TheAntwerpPianist, Antwerpen<br>Workshop <strong>14:00 – ~16:30</strong>, daarna netwerken tot <strong>17:45</strong> (toegang 14:00–18:00).<br>Gratis · max. 25 plaatsen.<br><br>Je e-mail wordt alleen hiervoor gebruikt: geen nieuwsbrief, geen spam.',
+      '<strong>Zondag 10 januari 2027</strong> · TheAntwerpPianist, Lijnwaadmarkt 3, 2000 Antwerpen<br>Workshop <strong>14:00 – ~16:30</strong>, daarna netwerken tot <strong>17:45</strong> (toegang 14:00–18:00).<br>Gratis · max. 25 plaatsen.<br><br>Je e-mail wordt alleen hiervoor gebruikt: geen nieuwsbrief, geen spam.',
     out: 'Toch niet meer kunnen? Antwoord gewoon op deze mail en ik haal je van de lijst.',
     role: 'Studio Thielman · AI-lezingen & workshops',
     tagline: 'AI-lezingen & workshops uit Lokeren',
@@ -120,7 +120,7 @@ const COPY_GW = {
     thanks: 'Thanks for registering for the hands-on group AI workshop.',
     promiseTitle: 'The details',
     promise:
-      '<strong>Sunday 10 January 2027</strong> · TheAntwerpPianist, Antwerp<br>Workshop <strong>14:00 – ~16:30</strong>, then networking until <strong>17:45</strong> (venue access 14:00–18:00).<br>Free · max. 25 spots.<br><br>Your email is only used for this: no newsletter, no spam.',
+      '<strong>Sunday 10 January 2027</strong> · TheAntwerpPianist, Lijnwaadmarkt 3, 2000 Antwerp<br>Workshop <strong>14:00 – ~16:30</strong>, then networking until <strong>17:45</strong> (venue access 14:00–18:00).<br>Free · max. 25 spots.<br><br>Your email is only used for this: no newsletter, no spam.',
     out: 'Can’t make it after all? Just reply to this email and I will take you off the list.',
     role: 'Studio Thielman · AI talks & workshops',
     tagline: 'AI talks & workshops from Belgium',

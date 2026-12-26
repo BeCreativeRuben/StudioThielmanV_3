@@ -286,6 +286,8 @@ export default function InterestListPage({ kind }: { kind: InterestListKind }) {
         name: event.locationName || 'TheAntwerpPianist',
         address: {
           '@type': 'PostalAddress',
+          ...(event.locationStreet ? { streetAddress: event.locationStreet } : {}),
+          ...(event.locationPostalCode ? { postalCode: event.locationPostalCode } : {}),
           addressLocality: event.locationLocality || 'Antwerpen',
           addressCountry: 'BE',
         },

@@ -161,7 +161,7 @@ export const enMessages = {
       '/group-workshop': {
         title: 'Free AI group workshop 10 Jan 2027',
         description:
-          'Free hands-on AI group workshop on Sunday 10 January 2027 at TheAntwerpPianist, Antwerp. For people who already use AI. Max. 25 spots. Register now.',
+          'Free hands-on AI group workshop on 10 January 2027 at TheAntwerpPianist, Lijnwaadmarkt 3, 2000 Antwerp. For people who already use AI. Register now.',
       },
       '/ai-masterclass': {
         title: 'AI Masterclass: Join the Interest List',
