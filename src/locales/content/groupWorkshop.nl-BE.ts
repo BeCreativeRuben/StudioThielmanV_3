@@ -7,16 +7,34 @@ export const groupWorkshopNl: InterestListContent = {
     backToTalks: 'AI-lezingen & workshops',
   },
   hero: {
-    eyebrow: 'Groepsworkshop · interesselijst',
+    eyebrow: 'Gratis AI-groepsworkshop · 10 januari 2027',
     title: 'Hands-on AI-workshop in groep',
+    nextLevel:
+      'Voor mensen die al met AI werken en de volgende stap willen zetten — praktisch, concreet, geen basisintroductie.',
     pitch:
       'Een praktische workshop in groep waarin je zelf met AI aan de slag gaat. Geen hype en geen slides vol theorie: je doet het zelf en neemt meteen bruikbare dingen mee.',
   },
+  event: {
+    label: 'PRAKTISCH',
+    details: [
+      { label: 'Datum', value: 'Zondag 10 januari 2027' },
+      { label: 'Locatie', value: 'TheAntwerpPianist, Antwerpen (toegang 14:00–18:00)' },
+      { label: 'Programma', value: 'Workshop 14:00 – ~16:30, daarna netwerken tot 17:45' },
+      { label: 'Prijs', value: 'Gratis' },
+      { label: 'Plaatsen', value: 'Max. 25 plaatsen' },
+    ],
+    startDate: '2027-01-10T14:00:00+01:00',
+    endDate: '2027-01-10T17:45:00+01:00',
+    locationName: 'TheAntwerpPianist',
+    locationLocality: 'Antwerpen',
+    isFree: true,
+    maxCapacity: 25,
+  },
   promise: {
-    title: 'Zo werkt het',
+    title: 'Inschrijven',
     text:
-      'Laat je e-mail achter. Zodra er genoeg inschrijvingen zijn en de datum en locatie vastliggen, krijg je één mail met alle info.',
-    noSpam: 'Je e-mail wordt alleen hiervoor gebruikt, geen nieuwsbrief, geen spam.',
+      'Schrijf je in voor zondag 10 januari 2027. Je krijgt een bevestiging in je inbox. Ruben gebruikt je antwoord over AI om de workshop persoonlijk en concreet te maken.',
+    noSpam: 'Je e-mail wordt alleen voor deze workshop gebruikt, geen nieuwsbrief, geen spam.',
   },
   learn: {
     label: 'WAT JE DOET',
@@ -30,10 +48,12 @@ export const groupWorkshopNl: InterestListContent = {
   },
   audience: {
     label: 'VOOR WIE',
-    text: 'Voor ondernemers, studenten, werknemers en iedereen die nieuwsgierig is naar AI.',
+    text:
+      'Voor ondernemers, studenten, werknemers en makers die AI al gebruiken — en die de volgende, praktische stap willen zetten. Dit is geen basisintroductie.',
   },
   form: {
-    title: 'Schrijf je in op de interesselijst',
+    title: 'Schrijf je in voor 10 januari 2027',
+    cliHint: '$ register --workshop',
     email: 'E-mail',
     firstName: 'Voornaam',
     optional: '(optioneel)',
@@ -45,22 +65,26 @@ export const groupWorkshopNl: InterestListContent = {
       { value: 'employee', label: 'Werknemer' },
       { value: 'other', label: 'Andere' },
     ],
-    submit: 'Zet me op de lijst',
+    aiUse: 'Waarvoor zou je AI het liefst willen inzetten?',
+    aiUseHint: 'Ruben gebruikt je antwoord om de workshop persoonlijk en concreet te maken.',
+    aiUsePlaceholder: 'Bijv. klantmails sneller beantwoorden, content maken, processen automatiseren…',
+    errorAiUse: 'Vertel kort waarvoor je AI wilt inzetten (min. een paar woorden).',
+    submit: 'Schrijf me in',
     submitting: 'Verzenden…',
     privacy: 'Door je in te schrijven ga je akkoord met de',
     privacyLink: 'privacyverklaring',
     errorEmail: 'Vul een geldig e-mailadres in',
-    errorSubmit: 'Er ging iets mis en je staat nog niet op de lijst. Probeer opnieuw, of mail naar',
-    successTitle: 'Je staat op de lijst.',
+    errorSubmit: 'Er ging iets mis en je bent nog niet ingeschreven. Probeer opnieuw, of mail naar',
+    successTitle: 'Je bent ingeschreven.',
     successText:
-      'Je krijgt één mail zodra de datum en locatie vastliggen. Er is een korte bevestiging onderweg naar je inbox.',
+      'Tot zondag 10 januari 2027 in Antwerpen. Er is een bevestiging onderweg naar je inbox.',
   },
   talksLink: {
     text: 'Voor bedrijven of scholen:',
     cta: 'bekijk AI-lezingen & workshops op maat',
   },
   nextStepLink: {
-    before: 'Ben je echt al enthousiast over AI en al veel mee bezig? Schrijf u dan in voor de ',
+    before: 'Wil je nog dieper — agents, MCP, API’s? Schrijf je in voor de ',
     cta: 'masterclass AI',
     after: '.',
     to: '/ai-masterclass',

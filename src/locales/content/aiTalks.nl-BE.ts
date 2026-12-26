@@ -67,7 +67,7 @@ export const aiTalksNl: typeof aiTalksEn = {
         formats: 'Open avondsessie · 1:1',
       },
     ],
-    enthusiastsNote: 'Open groepssessie? Zet je op de wachtlijst',
+    enthusiastsNote: 'Open groepsworkshop? Schrijf je in (10 jan 2027)',
     developersNote: 'Developers die agents in hun codebase willen: vraag naar de technische editie.',
   },
   themes: {
@@ -230,10 +230,10 @@ export const aiTalksNl: typeof aiTalksEn = {
       cta: 'Vraag het 1:1-traject aan',
     },
     groupClass: {
-      badge: 'Binnenkort',
+      badge: 'Gratis · 10 jan 2027',
       title: 'Open groepsles',
-      text: 'Een open sessie voor wie wil meedoen zonder een incompany workshop te organiseren. Er is nog geen datum — we plannen er pas een zodra genoeg mensen zich inschrijven. De interesselijst is vrijblijvend. Je krijgt een mail zodra een datum vastligt.',
-      cta: 'Schrijf je in op de interesselijst',
+      text: 'Gratis hands-on AI-groepsworkshop op zondag 10 januari 2027 bij TheAntwerpPianist in Antwerpen (14:00–~16:30, daarna netwerken tot 17:45). Voor mensen die al met AI werken en de volgende stap willen zetten — max. 25 plaatsen.',
+      cta: 'Schrijf je in voor 10 januari',
     },
     extras: [
       {
@@ -243,7 +243,7 @@ export const aiTalksNl: typeof aiTalksEn = {
         to: '#request',
       },
     ],
-    groupWorkshopLink: { text: 'Alleen, niet via een bedrijf of school?', cta: 'Schrijf je in op de interesselijst voor de open groepsworkshop' },
+    groupWorkshopLink: { text: 'Alleen, niet via een bedrijf of school?', cta: 'Schrijf je in voor de gratis groepsworkshop op 10 januari 2027' },
     note: 'Prijzen zijn richtprijzen vanaf. Verplaatsing buiten Vlaanderen en heel grote groepen krijgen een aparte offerte.',
   },
   process: {
@@ -312,7 +312,7 @@ export const aiTalksNl: typeof aiTalksEn = {
       },
       {
         question: 'Wanneer is de open groepsles?',
-        answer: 'Er is nog geen datum. Het is een open sessie, geen incompany workshop, en we plannen pas een datum zodra genoeg mensen op de interesselijst staan. Inschrijven is vrijblijvend. Je krijgt een mail zodra een datum vastligt.',
+        answer: 'Zondag 10 januari 2027 bij TheAntwerpPianist in Antwerpen. Workshop van 14:00 tot ~16:30, daarna netwerken tot 17:45 (toegang 14:00–18:00). Gratis, max. 25 plaatsen. Voor mensen die al met AI werken. Schrijf je in via de groepsworkshoppagina.',
       },
       {
         question: 'Wat is het verschil tussen een AI-lezing en een AI-workshop?',
@@ -411,7 +411,7 @@ export const aiTalksNl: typeof aiTalksEn = {
     courseLocation: 'Op locatie bij de klant (Vlaanderen, Brussel, Nederland)',
     serviceName: 'AI-lezingen & workshops',
     serviceDescription:
-      'Lezingen, keynotes en hands-on workshops over frontier AI, plus een tweedaags 1:1-traject (€1.000 excl. btw, huiswerk vóór dag 2) en een open groepsles zodra genoeg mensen zich inschrijven. Door Ruben Thielman.',
+      'Lezingen, keynotes en hands-on workshops over frontier AI, plus een tweedaags 1:1-traject (€1.000 excl. btw, huiswerk vóór dag 2) en een gratis open groepsworkshop op 10 januari 2027 in Antwerpen. Door Ruben Thielman.',
     breadcrumbHome: 'Home',
     breadcrumbPage: 'AI-lezingen & workshops',
   },

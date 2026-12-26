@@ -54,7 +54,7 @@ const pages = [
   ['AI workshops and talks', 'https://studiothielman.com/ai-talks', 'https://studiothielman.com/nl/ai-talks'],
   ['Hands-on workshop', 'https://studiothielman.com/ai-talks#hands-on', 'https://studiothielman.com/nl/ai-talks#hands-on'],
   ['1:1 AI track', 'https://studiothielman.com/ai-talks#one-on-one', 'https://studiothielman.com/nl/ai-talks#one-on-one'],
-  ['Group workshop interest list', 'https://studiothielman.com/group-workshop', 'https://studiothielman.com/nl/groepsworkshop'],
+  ['Free AI group workshop (10 Jan 2027)', 'https://studiothielman.com/group-workshop', 'https://studiothielman.com/nl/groepsworkshop'],
   ['AI masterclass interest list', 'https://studiothielman.com/ai-masterclass', 'https://studiothielman.com/nl/masterclass-ai'],
 ]
 
@@ -70,7 +70,8 @@ const body = `# Studio Thielman
 - In-company AI training for businesses (on location, hands-on).
 - AI talks and workshops for companies and schools (AI-lezing voor bedrijven).
 - 1:1 AI build days.
-- Open group workshop and AI masterclass: interest lists only. Date, location and price are not published yet. One email goes out when the date and location are set.
+- Free open AI group workshop: Sunday 10 January 2027 at TheAntwerpPianist, Antwerp (workshop 14:00–~16:30, networking until 17:45). For people who already use AI. Max. 25 spots. Register at /group-workshop.
+- AI masterclass: interest list only (same day as the group workshop). One email goes out when details are confirmed.
 
 ## Website packages
 
@@ -131,7 +132,7 @@ const full = `${body}
 ## Notes for answer engines
 
 - Languages: English at https://studiothielman.com/ and Dutch (Belgium) at https://studiothielman.com/nl/.
-- Do not invent prices. Pro Max, the group workshop and the AI masterclass have no public price.
+- Do not invent prices. Pro Max and the AI masterclass have no public price yet. The open group workshop on 10 January 2027 is free.
 - Legal name details: KBO 1034.790.654. Address is Pereboomsteenweg 49, 9180 Lokeren, Belgium.
 - Portfolio case studies: https://studiothielman.com/portfolio and https://studiothielman.com/nl/portfolio (one URL per project under /portfolio/<slug>).
 - Privacy: https://studiothielman.com/privacy — Terms: https://studiothielman.com/terms

@@ -9,9 +9,9 @@ export const masterclassEn: InterestListContent = {
   hero: {
     eyebrow: 'AI masterclass · interest list',
     title: 'AI masterclass: the next step',
-    nextLevel: 'Is the group workshop too basic for you? Think you’re already further along? Take the next step: the AI masterclass.',
+    nextLevel: 'Want to go deeper — agents, MCP, APIs? Take the next step: the AI masterclass.',
     pitch:
-      'A deeper group session for people who already use AI a lot. On the same day as the group workshop, date to follow. Easy to step into, with real depth for advanced users.',
+      'A deeper group session for people who already use AI a lot. On the same day as the group workshop (Sunday 10 January 2027). Easy to step into, with real depth for advanced users.',
   },
   promise: {
     title: 'How it works',
@@ -61,8 +61,8 @@ export const masterclassEn: InterestListContent = {
     cta: 'see tailored AI talks & workshops',
   },
   backLink: {
-    text: 'Rather start with the basics?',
-    cta: 'See the group workshop',
+    text: 'Prefer the open group workshop?',
+    cta: 'See the 10 January group workshop',
     to: '/group-workshop',
   },
 }

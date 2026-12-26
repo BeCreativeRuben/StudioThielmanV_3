@@ -3,20 +3,38 @@ import type { InterestListContent } from './interestList.types'
 export const groupWorkshopEn: InterestListContent = {
   shell: {
     brandTag: 'GROUP WORKSHOP',
-    navCta: 'Join the list',
+    navCta: 'Register',
     backToTalks: 'AI talks & workshops',
   },
   hero: {
-    eyebrow: 'Group workshop · interest list',
+    eyebrow: 'Free AI group workshop · 10 January 2027',
     title: 'Hands-on AI workshop, in a group',
+    nextLevel:
+      'For people who already use AI and want to take it to the next level — practical, concrete, not a beginner intro.',
     pitch:
       'A practical group workshop where you work with AI yourself. No hype and no wall of slides: you do it, and you leave with things you can use straight away.',
   },
+  event: {
+    label: 'DETAILS',
+    details: [
+      { label: 'Date', value: 'Sunday 10 January 2027' },
+      { label: 'Venue', value: 'TheAntwerpPianist, Antwerp (venue access 14:00–18:00)' },
+      { label: 'Schedule', value: 'Workshop 14:00 – ~16:30, then networking until 17:45' },
+      { label: 'Price', value: 'Free' },
+      { label: 'Capacity', value: 'Max. 25 spots' },
+    ],
+    startDate: '2027-01-10T14:00:00+01:00',
+    endDate: '2027-01-10T17:45:00+01:00',
+    locationName: 'TheAntwerpPianist',
+    locationLocality: 'Antwerp',
+    isFree: true,
+    maxCapacity: 25,
+  },
   promise: {
-    title: 'How it works',
+    title: 'Register',
     text:
-      'Leave your email. As soon as there are enough sign-ups and the date and location are fixed, you get one email with all the info.',
-    noSpam: 'Your email is only used for this. No newsletter, no spam.',
+      'Sign up for Sunday 10 January 2027. You get a confirmation in your inbox. Ruben uses your answer about AI to make the workshop personal and concrete.',
+    noSpam: 'Your email is only used for this workshop. No newsletter, no spam.',
   },
   learn: {
     label: 'WHAT YOU WILL DO',
@@ -30,10 +48,12 @@ export const groupWorkshopEn: InterestListContent = {
   },
   audience: {
     label: 'FOR WHO',
-    text: 'For entrepreneurs, students, employees and anyone who is curious about AI.',
+    text:
+      'For entrepreneurs, students, employees and makers who already use AI — and want the next practical step. This is not a beginner introduction.',
   },
   form: {
-    title: 'Join the interest list',
+    title: 'Register for 10 January 2027',
+    cliHint: '$ register --workshop',
     email: 'Email',
     firstName: 'First name',
     optional: '(optional)',
@@ -45,22 +65,26 @@ export const groupWorkshopEn: InterestListContent = {
       { value: 'employee', label: 'An employee' },
       { value: 'other', label: 'Other' },
     ],
-    submit: 'Put me on the list',
+    aiUse: 'What would you love to use AI for?',
+    aiUseHint: 'Ruben uses your answer to personalise the workshop and keep it concrete.',
+    aiUsePlaceholder: 'e.g. reply to client emails faster, create content, automate processes…',
+    errorAiUse: 'Tell us briefly what you would love to use AI for (a few words minimum).',
+    submit: 'Register me',
     submitting: 'Sending…',
     privacy: 'By signing up you agree to the',
     privacyLink: 'privacy policy',
     errorEmail: 'Enter a valid email address',
-    errorSubmit: 'Something went wrong and you are not on the list yet. Try again, or email',
-    successTitle: 'You are on the list.',
+    errorSubmit: 'Something went wrong and you are not registered yet. Try again, or email',
+    successTitle: 'You are registered.',
     successText:
-      'You will get one email as soon as the date and location are fixed. A short confirmation is on its way to your inbox.',
+      'See you on Sunday 10 January 2027 in Antwerp. A confirmation is on its way to your inbox.',
   },
   talksLink: {
     text: 'For companies or schools:',
     cta: 'see tailored AI talks & workshops',
   },
   nextStepLink: {
-    before: 'Already really into AI and using it a lot? Sign up for the ',
+    before: 'Want to go deeper — agents, MCP, APIs? Sign up for the ',
     cta: 'AI masterclass',
     after: '.',
     to: '/ai-masterclass',
