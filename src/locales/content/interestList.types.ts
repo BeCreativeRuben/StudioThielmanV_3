@@ -19,6 +19,8 @@ export interface InterestListEvent {
   startDate?: string
   endDate?: string
   locationName?: string
+  locationStreet?: string
+  locationPostalCode?: string
   locationLocality?: string
   isFree?: boolean
   maxCapacity?: number
