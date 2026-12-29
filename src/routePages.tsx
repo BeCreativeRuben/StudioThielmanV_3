@@ -48,6 +48,7 @@ export const pages = {
   aiTalks: createRoute('aiTalks', () => import('./pages/AiTalks')),
   groupWorkshop: createRoute('groupWorkshop', () => import('./pages/GroupWorkshop')),
   masterclass: createRoute('masterclass', () => import('./pages/Masterclass')),
+  aiAssistant: createRoute('aiAssistant', () => import('./pages/AiAssistant')),
   notFound: createRoute('notFound', () => import('./pages/NotFound')),
 }
 
@@ -73,6 +74,7 @@ export function pageIdForPath(pathname: string): PageId {
   if (path === '/ai-talks') return 'aiTalks'
   if (path === '/group-workshop') return 'groupWorkshop'
   if (path === '/ai-masterclass') return 'masterclass'
+  if (path === '/ai-assistant') return 'aiAssistant'
   return 'notFound'
 }
 

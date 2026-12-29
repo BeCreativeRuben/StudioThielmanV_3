@@ -12,6 +12,7 @@ import { aiTalksEn } from './content/aiTalks.en'
 import { groupWorkshopEn } from './content/groupWorkshop.en'
 import { masterclassEn } from './content/masterclass.en'
 import { reviewsEn } from './content/reviews.en'
+import { aiAssistantEn } from './content/aiAssistant.en'
 
 export const enMessages = {
   common: {
@@ -25,6 +26,7 @@ export const enMessages = {
       reviews: 'Reviews',
       contact: 'Contact',
       workshops: 'Workshops',
+      aiAssistant: 'AI assistant',
     },
     cta: {
       bookCall: 'Book a Call',
@@ -57,6 +59,7 @@ export const enMessages = {
       ecommerce: 'E-commerce',
       workshops: 'Workshops',
       aiTalks: 'AI Talks & Lectures',
+      aiAssistant: 'Internal AI assistant',
       copyright: '© {{year}} Studio Thielman. All rights reserved.',
       companyNumber: 'Company no.',
       privacy: 'Privacy Policy',
@@ -168,6 +171,11 @@ export const enMessages = {
         description:
           'AI masterclass interest list: agents, MCP, APIs and building with AI. One email when the date and location are set.',
       },
+      '/ai-assistant': {
+        title: 'Internal AI assistant for SMEs',
+        description:
+          'Private internal AI for accounting firms, law firms and insurance brokers. Scan €1,500, build €6,500, managed €750/month excl. VAT.',
+      },
     },
     structured: {
       areaServed: 'Worldwide',
@@ -189,4 +197,5 @@ export const enMessages = {
   groupWorkshop: groupWorkshopEn,
   masterclass: masterclassEn,
   reviews: reviewsEn,
+  aiAssistant: aiAssistantEn,
 }

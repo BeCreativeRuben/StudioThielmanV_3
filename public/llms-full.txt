@@ -5,6 +5,7 @@
 ## Services
 
 - Professional websites: design, build and hosting. Packages start at €25/month excl. VAT.
+- Internal AI assistant for professional service SMEs (accounting firms, law firms, insurance brokers): private, locally hosted with partner Nexora / Sander Thielman. Scan €1,500 (credited toward build), build €6,500, managed €750/month excl. VAT. Extra guidance beyond 4 hrs/month: €85/hour. Details at /ai-assistant.
 - In-company AI training for businesses (on location, hands-on).
 - AI talks and workshops for companies and schools (AI-lezing voor bedrijven).
 - 1:1 AI build days.
@@ -60,6 +61,7 @@ Pereboomsteenweg 49, 9180 Lokeren · +32 493 50 56 41 · info@studiothielman.com
 - 1:1 AI track: https://studiothielman.com/ai-talks#one-on-one (NL: https://studiothielman.com/nl/ai-talks#one-on-one)
 - Free AI group workshop (10 Jan 2027): https://studiothielman.com/group-workshop (NL: https://studiothielman.com/nl/groepsworkshop)
 - AI masterclass interest list: https://studiothielman.com/ai-masterclass (NL: https://studiothielman.com/nl/masterclass-ai)
+- Internal AI assistant: https://studiothielman.com/ai-assistant (NL: https://studiothielman.com/nl/ai-assistent)
 
 ## FAQ
 

@@ -19,6 +19,8 @@
     { "source": "/masterclass-ai", "destination": "/nl/masterclass-ai", "permanent": true },
     { "source": "/nl/masterclass", "destination": "/nl/masterclass-ai", "permanent": true },
     { "source": "/nl/ai-masterclass", "destination": "/nl/masterclass-ai", "permanent": true },
+    { "source": "/nl/ai-assistant", "destination": "/nl/ai-assistent", "permanent": true },
+    { "source": "/ai-assistent", "destination": "/nl/ai-assistent", "permanent": true },
     { "source": "/workshops", "destination": "/ai-talks", "statusCode": 301 },
     { "source": "/workshops/", "destination": "/ai-talks", "statusCode": 301 },
     { "source": "/workshops/:path*", "destination": "/ai-talks", "statusCode": 301 },

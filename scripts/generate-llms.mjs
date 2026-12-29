@@ -14,9 +14,13 @@ const packages = read('src/locales/content/packages.en.ts')
 const talks = read('src/locales/content/aiTalks.en.ts')
 const home = read('src/locales/content/home.en.ts')
 const group = read('src/locales/en.ts')
+const aiAssistant = read('src/locales/content/aiAssistant.en.ts')
 
 for (const needle of ['€25/month', '+ €150 startup', '€40/month', '+ €250 startup', 'Price to be determined']) {
   mustInclude(packages, needle, 'packages.en.ts')
+}
+for (const needle of ["price: '€1,500'", "price: '€6,500'", "price: '€750 / month'", '€85/hour', 'Nexora']) {
+  mustInclude(aiAssistant, needle, 'aiAssistant.en.ts')
 }
 for (const needle of [
   "price: '€450'",
@@ -56,6 +60,7 @@ const pages = [
   ['1:1 AI track', 'https://studiothielman.com/ai-talks#one-on-one', 'https://studiothielman.com/nl/ai-talks#one-on-one'],
   ['Free AI group workshop (10 Jan 2027)', 'https://studiothielman.com/group-workshop', 'https://studiothielman.com/nl/groepsworkshop'],
   ['AI masterclass interest list', 'https://studiothielman.com/ai-masterclass', 'https://studiothielman.com/nl/masterclass-ai'],
+  ['Internal AI assistant', 'https://studiothielman.com/ai-assistant', 'https://studiothielman.com/nl/ai-assistent'],
 ]
 
 const pageLines = pages.map(([label, en, nl]) => `- ${label}: ${en} (NL: ${nl})`).join('\n')
@@ -67,6 +72,7 @@ const body = `# Studio Thielman
 ## Services
 
 - Professional websites: design, build and hosting. Packages start at €25/month excl. VAT.
+- Internal AI assistant for professional service SMEs (accounting firms, law firms, insurance brokers): private, locally hosted with partner Nexora / Sander Thielman. Scan €1,500 (credited toward build), build €6,500, managed €750/month excl. VAT. Extra guidance beyond 4 hrs/month: €85/hour. Details at /ai-assistant.
 - In-company AI training for businesses (on location, hands-on).
 - AI talks and workshops for companies and schools (AI-lezing voor bedrijven).
 - 1:1 AI build days.

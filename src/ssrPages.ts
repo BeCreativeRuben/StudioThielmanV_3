@@ -21,6 +21,7 @@ import HackersAndRavers from './pages/HackersAndRavers'
 import AiTalks from './pages/AiTalks'
 import GroupWorkshop from './pages/GroupWorkshop'
 import Masterclass from './pages/Masterclass'
+import AiAssistant from './pages/AiAssistant'
 import NotFound from './pages/NotFound'
 
 registerPage('home', Home)
@@ -41,4 +42,5 @@ registerPage('hackers', HackersAndRavers)
 registerPage('aiTalks', AiTalks)
 registerPage('groupWorkshop', GroupWorkshop)
 registerPage('masterclass', Masterclass)
+registerPage('aiAssistant', AiAssistant)
 registerPage('notFound', NotFound)
