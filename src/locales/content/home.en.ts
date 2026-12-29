@@ -1,9 +1,12 @@
 export const homeEn = {
   hero: {
-    title: 'Innovative web solutions for modern business',
+    title: 'AI assistants and automations for SMEs',
     subtitle:
-      "Whether you're a startup, an established business, or an enterprise, we're here to help you reach new heights online.",
+      'Knowledge scattered across mailboxes and folders. Hours lost to repetitive search. Client data that cannot go to public AI tools. We build private internal AI assistants and automations that stay inside your firm.',
     connect: 'Connect with us',
+    primaryCta: 'Book your scan',
+    secondaryCta: 'See the AI assistant',
+    bookingNote: 'AI assistant scan — Studio Thielman',
   },
   chat: {
     help: 'Can I help?',
@@ -20,9 +23,9 @@ export const homeEn = {
   },
   about: {
     label: 'ABOUT US',
-    title: 'We build websites that work.',
-    p1: 'No fluff. No overpromising. Just clean, effective websites that help your business grow.',
-    p2: 'We focus on what matters: your goals, your audience, and results that make a difference.',
+    title: 'We build AI that stays in your office.',
+    p1: 'No fluff. No public-cloud shortcuts with client dossiers. Private assistants and automations for professional service SMEs.',
+    p2: 'Studio Thielman focuses on what saves time: answers from your own documents, workflows that run themselves, and clear next steps after a scan.',
     projects: 'Projects realised',
     reviews: 'reviews',
     quote: 'Thank you Ruben for integrating AI even more in our daily workflow.',
@@ -34,110 +37,74 @@ export const homeEn = {
   },
   portfolio: {
     label: 'OUR WORK',
-    title: 'Explore Our Portfolio Showcase',
+    title: 'Selected work',
   },
-  services: {
-    label: 'OUR SERVICES',
-    title: 'Services We Offer',
-    intro1: 'We provide comprehensive web solutions tailored to your business needs.',
-    intro2: "From custom web design to e-commerce solutions, we've got you covered.",
+  offer: {
+    label: 'WHAT WE OFFER',
+    title: 'Three clear layers',
+    intro: 'Start with the core product, add automations where needed, or begin with a workshop.',
+    layers: [
+      {
+        key: 'assistant',
+        title: 'Internal AI assistant',
+        description:
+          'Private answers on your own dossiers and systems. Locally hosted with partner Nexora. For accounting firms, law firms and insurance brokers.',
+        meta: 'Scan €1,500 · Build €6,500 · Managed €750/month · excl. VAT',
+        cta: 'View offer',
+        to: '/ai-assistant',
+        primary: true,
+      },
+      {
+        key: 'automations',
+        title: 'Custom AI automations',
+        description: 'Workflows, integrations, intake and follow-up — scoped to your stack after a scan.',
+        meta: 'Price after scan',
+        cta: 'Learn more',
+        to: '/ai-automations',
+        primary: false,
+      },
+      {
+        key: 'workshops',
+        title: 'AI workshops & talks',
+        description: 'Hands-on sessions for teams, 1:1 build days, and open workshops. A practical way in.',
+        meta: 'From talks to in-company labs',
+        cta: 'Workshops & talks',
+        to: '/ai-talks',
+        primary: false,
+        newTab: true,
+      },
+    ],
+  },
+  websitesTeaser: {
+    label: 'WEBSITES',
+    title: 'Also your website — with AI where it helps',
+    body: 'Websites are a side offering. Clear, fast sites with AI chat, smart intake and automated follow-up. Price on request.',
+    cta: 'Website details',
+    to: '/websites',
+  },
+  proof: {
+    label: 'PROOF',
+    title: 'How this site works',
+    intro:
+      'This website uses the same idea we sell: AI that helps visitors without putting your data on a public chatbot free-for-all. The chat pill on this site is powered by Tinrate — an existing embed, not a new backend.',
     items: [
       {
-        title: 'Custom Web Design',
-        description:
-          'We create unique, responsive websites tailored to your brand and business needs. Every website is built from scratch, ensuring your brand stands out.',
-        benefits: 'Get a website that looks professional, loads fast, and works perfectly on every device.',
-        features: [
-          'Fully responsive design (mobile, tablet, desktop)',
-          'Custom UI/UX design based on your brand',
-          'Fast loading times and optimized performance',
-          'Cross-browser compatibility',
-          'Modern animations and interactions',
-          'Accessibility compliance (WCAG 2.1 AA)',
-        ],
+        title: 'Client portal with AI intake',
+        body: 'Existing clients work through the Studio Thielman portal — including AI-assisted intake where we set it up.',
+        cta: 'Client portal',
+        href: 'external-portal',
       },
       {
-        title: 'Branding & Graphic Design',
-        description:
-          'Complete branding solutions to establish your visual identity. From logo design to brand guidelines, we help you create a cohesive brand presence.',
-        benefits: 'Build a memorable brand that customers recognize and trust.',
-        features: [
-          'Logo design and brand identity',
-          'Color palette and typography selection',
-          'Brand style guide creation',
-          'Social media asset design',
-          'Business card and print materials',
-          'Brand consistency across all touchpoints',
-        ],
+        title: 'Builders Battle — 2nd place',
+        body: 'At Hackers & Ravers we took 2nd place in the Builders Battle with the Caffeinated Robo Ravers — building under pressure, not pitching slides.',
+        cta: 'View the case',
+        to: '/hackers-and-ravers',
       },
       {
-        title: 'SEO & Digital Marketing',
-        description:
-          'Boost your online visibility and reach your target audience effectively. We implement proven SEO strategies to drive organic traffic and conversions.',
-        benefits: 'Rank higher in search results and attract more qualified leads.',
-        features: [
-          'On-page SEO optimization',
-          'Keyword research and strategy',
-          'Content optimization',
-          'Technical SEO audits',
-          'Google Analytics integration',
-          'Monthly performance reports',
-          'Local SEO for businesses',
-          'Link building strategies',
-        ],
-      },
-      {
-        title: 'E-commerce Solutions',
-        description:
-          'Sell online with a seamless shopping experience. We build e-commerce stores that convert visitors into customers.',
-        benefits: 'Launch an online store that is easy to manage and optimized for sales.',
-        features: [
-          'Shopify, WooCommerce, or custom stores',
-          'Product catalog setup',
-          'Payment gateway integration',
-          'Inventory management',
-          'Order tracking and notifications',
-          'Mobile-optimized checkout',
-        ],
-      },
-      {
-        title: 'AI Integrations',
-        description:
-          'A private internal AI assistant for professional service SMEs — accounting firms, law firms and insurance brokers. Built on your own documents and systems, hosted locally with partner Nexora.',
-        benefits: 'Direct answers from your dossiers, without putting client data on public AI tools.',
-        features: [
-          'Internal AI assistant on your own documents',
-          'Local hosting — data stays in-house',
-          'Up to 3 standard integrations (e.g. Microsoft 365, SharePoint)',
-          'Training, monitoring and ongoing support',
-          'Scan, build and managed in three fixed steps',
-        ],
-      },
-      {
-        title: 'CMS & Content Management',
-        description:
-          'Update your website content easily without technical knowledge. We set up intuitive content management systems.',
-        benefits: 'Manage your website content independently and keep your site fresh.',
-        features: [
-          'Easy-to-use admin dashboard',
-          'Page and blog management',
-          'Media library',
-          'Role-based access',
-          'Training and documentation',
-        ],
-      },
-      {
-        title: 'Workshops',
-        description:
-          'Hands-on AI sessions — in-company for teams, or 1:1 if you want to build your first app or workflow from scratch.',
-        benefits: 'Your team leaves with a rewritten routine, or you walk out with your own app. No demo theatre.',
-        features: [
-          'DCCFC prompt model (goal, context, constraints, format, check)',
-          'Lab: learn faster',
-          'Lab: rewrite a recurring workflow',
-          'Lab: your own prompt pack or mini-assistant',
-          'Boundaries, habits, 7-day plan',
-        ],
+        title: 'Proposal for a tax firm near Antwerp',
+        body: 'Together with Nexora we prepared a private local AI assistant on their own dossiers and knowledge base — fully privately hosted. No invented results here; just the work we scoped.',
+        cta: 'Internal AI assistant',
+        to: '/ai-assistant',
       },
     ],
   },
@@ -183,25 +150,25 @@ export const homeEn = {
   values: {
     title: 'What We Stand For',
     items: [
-      { title: 'Professionalism', description: 'We are experts. Our work speaks. No compromises on quality.' },
+      { title: 'Clarity', description: 'Fixed steps. Clear prices where we publish them. No package theatre.' },
       {
-        title: 'Accessibility',
-        description: 'Enterprise-grade solutions at startup prices. Everyone deserves a professional web presence.',
+        title: 'Privacy first',
+        description: 'Client data stays in your systems or in the EU. Public AI tools are not the dump.',
       },
       {
-        title: 'Innovation',
-        description: 'AI-powered solutions that give you a competitive edge. We stay ahead of the curve.',
+        title: 'Practical AI',
+        description: 'Assistants and automations on the work you already do — not demos that die after the kickoff.',
       },
       {
         title: 'Partnership',
-        description: "We're invested in your success. Personal support included. Your growth is our success.",
+        description: 'Scan, build, managed. Personal support. Hardware and install with Nexora where needed.',
       },
     ],
   },
   blog: {
     label: 'BLOG',
     title: 'Our expert insights.',
-    subtitle: 'Practical articles on web design, SEO, and AI for Belgian businesses.',
+    subtitle: 'Practical articles on AI, automation, and online work for Belgian businesses.',
     days: 'Days',
     hours: 'Hours',
     minutes: 'Minutes',
@@ -223,5 +190,5 @@ export const homeEn = {
       default: '✨',
     },
   },
-  marquee: 'BUILDING FUTURES TOGETHER',
+  marquee: 'AI THAT STAYS IN YOUR FIRM',
 }

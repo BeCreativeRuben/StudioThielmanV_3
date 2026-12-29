@@ -1,5 +1,4 @@
 import { homeNl } from './content/home.nl-BE'
-import { packagesNl } from './content/packages.nl-BE'
 import { howItWorksNl } from './content/howItWorks.nl-BE'
 import { aboutNl } from './content/about.nl-BE'
 import { contactNl } from './content/contact.nl-BE'
@@ -13,12 +12,13 @@ import { groupWorkshopNl } from './content/groupWorkshop.nl-BE'
 import { masterclassNl } from './content/masterclass.nl-BE'
 import { reviewsNl } from './content/reviews.nl-BE'
 import { aiAssistantNl } from './content/aiAssistant.nl-BE'
+import { aiAutomationsNl } from './content/aiAutomations.nl-BE'
+import { websitesNl } from './content/websites.nl-BE'
 
 export const nlBEMessages = {
   common: {
     nav: {
       home: 'Home',
-      packages: 'Pakketten',
       portfolio: 'Portfolio',
       blog: 'Blog',
       howItWorks: 'Werkwijze',
@@ -27,17 +27,19 @@ export const nlBEMessages = {
       contact: 'Contact',
       workshops: 'Workshops',
       aiAssistant: 'AI-assistent',
+      aiAutomations: 'Automatisaties',
+      websites: 'Websites',
     },
     cta: {
       bookCall: 'Plan een gesprek',
       clientPortal: 'Klantenportaal',
-      viewPackages: 'Bekijk pakketten',
       getQuote: 'Offerte aanvragen',
       learnMore: 'Meer info',
       discoverMore: 'Ontdek meer',
       getStarted: 'Start nu',
       contactUs: 'Contacteer ons',
       readMore: 'Lees meer',
+      bookScan: 'Boek je scan',
     },
     lang: {
       switchToNl: 'Nederlands (België)',
@@ -47,19 +49,17 @@ export const nlBEMessages = {
     footer: {
       contactLabel: 'CONTACT',
       contactUs: 'Contacteer ons',
-      tagline: 'Van ontwikkeling tot marketing — wij brengen je visie tot leven.',
+      tagline: "AI-assistenten en automatisaties voor kmo's — privé, praktisch, in je systemen.",
       quickLinks: 'Snelle links',
       aboutUs: 'Over ons',
       services: 'Diensten',
       projects: 'Projecten',
       socialMedia: 'Social media',
-      customWeb: 'Custom web',
-      branding: 'Branding',
-      seo: 'SEO',
-      ecommerce: 'E-commerce',
       workshops: 'Workshops',
       aiTalks: 'AI-lezingen',
       aiAssistant: 'Interne AI-assistent',
+      aiAutomations: 'AI-automatisaties',
+      websites: 'Websites',
       copyright: '© {{year}} Studio Thielman. Alle rechten voorbehouden.',
       companyNumber: 'KBO',
       privacy: 'Privacybeleid',
@@ -76,9 +76,9 @@ export const nlBEMessages = {
     },
     notFound: {
       title: 'Pagina niet gevonden',
-      body: 'Die pagina bestaat niet. Ga naar home, pakketten of contact.',
+      body: 'Die pagina bestaat niet. Ga naar home, de AI-assistent of contact.',
       home: 'Home',
-      packages: 'Pakketten',
+      aiAssistant: 'AI-assistent',
       contact: 'Contact',
     },
     a11y: {
@@ -93,7 +93,6 @@ export const nlBEMessages = {
     progress: 'Voortgang',
     keyBenefit: 'Belangrijkste voordeel',
     whatsIncluded: 'Inbegrepen:',
-    viewPackagesArrow: 'Bekijk pakketten →',
     contactDirectly: 'Direct contact →',
     pressEnter: 'Druk Enter om te versturen',
     projectImage: 'Projectafbeelding',
@@ -101,29 +100,29 @@ export const nlBEMessages = {
   },
   seo: {
     siteName: 'Studio Thielman',
-    tagline: 'Professionele websites vanaf €25/maand',
+    tagline: "AI-assistenten en automatisaties voor kmo's",
     defaultDescription:
-      'Professionele websites voor Belgische KMO\'s. Custom webdesign, SEO en AI-integraties vanaf €25/maand. Boek je gratis kennismakingsgesprek.',
+      "Privé interne AI-assistenten en automatisaties op maat voor dienstverlenende kmo's. Boek je scan bij Studio Thielman.",
     routes: {
       '/': {
-        title: 'Professionele websites vanaf €25/maand',
+        title: "AI-assistenten & automatisaties voor kmo's",
         description:
-          'Websites op maat voor Vlaamse en Belgische ondernemers. Webdesign, SEO en AI vanaf €25/maand.',
+          "Privé interne AI-assistenten en automatisaties voor kmo's. Kennis blijft in je kantoor. Boek je scan.",
       },
-      '/packages': {
-        title: 'Websitepakketten & prijzen',
+      '/websites': {
+        title: 'Websites met AI-integraties',
         description:
-          'Vergelijk Starter, Growth en Pro Max. Transparante prijzen vanaf €25/maand voor Belgische bedrijven.',
+          'Websites als bijzaak: heldere, snelle sites met AI-chat, slimme intake en automatische opvolging. Prijs op aanvraag.',
       },
       '/portfolio': {
         title: 'Portfolio & cases',
         description:
-          'Websites en platformen gebouwd door Studio Thielman voor klanten in België en Nederland.',
+          'Geselecteerd werk van Studio Thielman: portalen, platformen en AI-gerelateerde builds.',
       },
       '/blog': {
         title: 'Blog & inzichten',
         description:
-          'Praktische artikelen over webdesign, SEO, AI en online zichtbaarheid voor Belgische ondernemers.',
+          'Praktische artikelen over AI, automatisatie en online werken voor Belgische ondernemers.',
       },
       '/current-projects': {
         title: 'Lopende projecten',
@@ -132,21 +131,21 @@ export const nlBEMessages = {
       '/how-it-works': {
         title: 'Onze werkwijze',
         description:
-          'Van kennismaking tot launch: strategie, design, ontwikkeling en ondersteuning.',
+          'Van scan tot livegang: hoe Studio Thielman AI-assistenten en automatisaties afbakent, bouwt en ondersteunt.',
       },
       '/reviews': {
         title: 'Klantreviews',
         description:
-          'Lees wat klanten van Studio Thielman zeggen over onze websites, aanpak en resultaten.',
+          'Lees wat klanten van Studio Thielman zeggen over onze aanpak en resultaten.',
       },
       '/about': {
         title: 'Over ons',
         description:
-          'Studio Thielman — Belgisch webstudio voor professionele, toegankelijke en resultaatgerichte websites.',
+          "Studio Thielman — AI-assistenten en automatisaties voor kmo's, vanuit Lokeren.",
       },
       '/contact': {
         title: 'Contact',
-        description: 'Boek een gratis gesprek of stuur een bericht over de website die je nodig hebt.',
+        description: 'Boek een scan of stuur een bericht over AI-assistenten, automatisaties of een website.',
       },
       '/privacy': {
         title: 'Privacybeleid',
@@ -176,15 +175,20 @@ export const nlBEMessages = {
         description:
           'Privé interne AI voor boekhoudkantoren, advocaten en verzekeringsmakelaars. Scan €1.500, bouw €6.500, beheer €750/maand excl. btw.',
       },
+      '/ai-automations': {
+        title: "AI-automatisaties op maat voor kmo's",
+        description:
+          'Workflows, koppelingen, intake en opvolging voor dienstverlenende kmo’s. Prijs na een scan.',
+      },
     },
     structured: {
       areaServed: 'België',
       serviceDescription:
-        'Webdesign en development voor Belgische bedrijven: professionele websites, SEO en AI-integraties.',
+        "Studio Thielman bouwt privé interne AI-assistenten en automatisaties op maat voor dienstverlenende kmo's.",
     },
   },
   home: homeNl,
-  packages: packagesNl,
+  websites: websitesNl,
   howItWorks: howItWorksNl,
   about: aboutNl,
   contact: contactNl,
@@ -198,4 +202,5 @@ export const nlBEMessages = {
   masterclass: masterclassNl,
   reviews: reviewsNl,
   aiAssistant: aiAssistantNl,
+  aiAutomations: aiAutomationsNl,
 }

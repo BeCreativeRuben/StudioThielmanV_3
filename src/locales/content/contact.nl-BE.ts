@@ -1,8 +1,10 @@
-export const contactNl = {
+import type { contactEn } from './contact.en'
+
+export const contactNl: typeof contactEn = {
   hero: {
     label: 'CONTACT',
     title: 'Laten we starten',
-    subtitle: 'Vertel over je project — we antwoorden meestal binnen 24 uur.',
+    subtitle: 'Vertel wat je nodig hebt — we antwoorden meestal binnen 24 uur.',
   },
   info: {
     title: 'Neem contact op',
@@ -17,7 +19,7 @@ export const contactNl = {
     phone: 'Telefoon *',
     businessDescription: 'Korte bedrijfsomschrijving *',
     businessDescriptionHint: '(max. 100 tekens)',
-    package: 'Geïnteresseerd pakket *',
+    package: 'Waarin ben je geïnteresseerd? *',
     packageOtherPlaceholder: 'Specificeer...',
     existingWebsite: 'Heb je al een website?',
     websiteUrl: 'Website-URL',
@@ -29,16 +31,17 @@ export const contactNl = {
     submit: 'Formulier versturen',
     submitting: 'Bezig met versturen...',
     packages: {
-      starter: 'Starter',
-      growth: 'Growth',
-      promax: 'Pro Max',
+      assistant: 'Interne AI-assistent',
+      automations: 'AI-automatisaties',
+      workshops: 'Workshops & lezingen',
+      website: 'Website',
       other: 'Anders',
     },
     errors: {
       required: 'Dit veld is verplicht',
       email: 'Voer een geldig e-mailadres in',
-      package: 'Selecteer een pakket',
-      packageOther: 'Geef aan welk pakket je interesseert',
+      package: 'Selecteer een optie',
+      packageOther: 'Geef aan wat je interesseert',
       privacyConsent: 'Aanvaard de privacyverklaring om verder te gaan',
     },
     submitError: 'Er lijkt een technisch probleem te zijn. Neem liever rechtstreeks contact met ons op!',
@@ -47,6 +50,6 @@ export const contactNl = {
     title: 'Bedankt!',
     message: 'We hebben je gegevens ontvangen en nemen binnen 24 uur contact op.',
     home: 'Terug naar home',
-    packages: 'Bekijk pakketten',
+    assistant: 'Bekijk AI-assistent',
   },
 }

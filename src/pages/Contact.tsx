@@ -11,9 +11,10 @@ import CalInlineEmbed from '../components/CalInlineEmbed'
 import { getCalLink } from '../config/cal'
 
 const PACKAGE_OPTIONS = [
-  { value: 'Starter', labelKey: 'starter' as const },
-  { value: 'Growth', labelKey: 'growth' as const },
-  { value: 'Pro Max', labelKey: 'promax' as const },
+  { value: 'Internal AI assistant', labelKey: 'assistant' as const },
+  { value: 'AI automations', labelKey: 'automations' as const },
+  { value: 'Workshops', labelKey: 'workshops' as const },
+  { value: 'Website', labelKey: 'website' as const },
   { value: 'Other', labelKey: 'other' as const },
 ]
 
@@ -228,8 +229,8 @@ export default function Contact() {
               <LocalizedLink to="/">
                 <Button variant="outline">{c.success.home}</Button>
               </LocalizedLink>
-              <LocalizedLink to="/packages">
-                <Button variant="cta">{c.success.packages}</Button>
+              <LocalizedLink to="/ai-assistant">
+                <Button variant="cta">{c.success.assistant}</Button>
               </LocalizedLink>
             </div>
           </div>

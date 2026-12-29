@@ -1,22 +1,22 @@
 export const aboutNl = {
   hero: {
     label: 'OVER ONS',
-    title: 'Web eenvoudig en krachtig maken',
-    subtitle: 'Digitale ervaringen met passie, vakmanschap en focus op resultaat in België.',
+    title: 'AI die in je kantoor blijft',
+    subtitle: 'Privé assistenten en automatisaties voor dienstverlenende kmo’s — vanuit Lokeren.',
   },
   founder: {
     label: 'OPRICHTER',
     name: 'Ruben Thielman',
     paragraphs: [
-      'Ik ben een gepassioneerde software- en webdeveloper die uitzonderlijke digitale ervaringen bouwt. Met focus op clean code, innovatie en gebruikersgericht design breng ik ideeën tot leven.',
-      'Mijn werk combineert technische expertise met creatief probleemoplossen. Of het nu gaat om responsive webapps, robuuste software of intuïtieve interfaces — elk project krijgt de nodige aandacht voor detail.',
-      'Op mijn 22e breng ik frisse energie en moderne aanpakken, zodat jouw bedrijf oplossingen krijgt die écht werken.',
+      'Ik ben Ruben Thielman. Ik bouw privé AI-assistenten en automatisaties op je eigen documenten en tools — niet op publieke chatbots die klantdossiers niet mogen zien.',
+      'Studio Thielman focust op dienstverlenende kmo’s: boekhoudkantoren, advocaten, verzekeringsmakelaars. Heldere stappen: scan, bouw, beheer. Hardware en installatie met partner Nexora waar nodig.',
+      'Websites blijven beschikbaar als bijzaak — vaak met AI-intake en opvolging. Workshops en lezingen blijven een praktische instap.',
     ],
   },
   story: {
     title: 'Het verhaal',
-    p1: 'Studio Thielman startte vanuit één overtuiging: elke onderneming verdient een professionele website — zonder enterprise-prijzen of onnodige complexiteit.',
-    p2: 'Opgericht door Ruben Thielman: een Belgisch webstudio met clean code, doordacht design en moderne tools zoals AI.',
+    p1: 'Studio Thielman startte vanuit één overtuiging: kmo’s verdienen serieuze AI zonder klantgegevens op publieke platformen te dumpen.',
+    p2: 'Opgericht door Ruben Thielman in Lokeren: praktische AI, zorgvuldige koppelingen, en heldere voorstellen na een scan.',
   },
   teamSection: {
     label: 'ONS TEAM',

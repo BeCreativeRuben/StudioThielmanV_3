@@ -11,7 +11,7 @@ export function withEmailFooterText(text: string): string {
 export const EMAIL_BRAND = {
   siteUrl: 'https://studiothielman.com',
   siteName: 'Studio Thielman',
-  tagline: 'Professional websites starting at €25/month',
+  tagline: 'AI assistants and automations for SMEs',
   logoUrl: 'https://studiothielman.com/logo.png',
   colors: {
     primary: '#000000',

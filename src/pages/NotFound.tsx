@@ -23,8 +23,8 @@ export default function NotFound() {
             <LocalizedLink to="/">
               <Button variant="secondary">{t('common.notFound.home')}</Button>
             </LocalizedLink>
-            <LocalizedLink to="/packages">
-              <Button variant="secondary">{t('common.notFound.packages')}</Button>
+            <LocalizedLink to="/ai-assistant">
+              <Button variant="secondary">{t('common.notFound.aiAssistant')}</Button>
             </LocalizedLink>
             <LocalizedLink to="/contact">
               <Button variant="cta">{t('common.notFound.contact')}</Button>

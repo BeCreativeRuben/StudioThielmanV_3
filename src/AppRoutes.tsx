@@ -12,6 +12,7 @@ const AiTalksPage = pages.aiTalks
 const GroupWorkshopPage = pages.groupWorkshop
 const MasterclassPage = pages.masterclass
 const AiAssistantPage = pages.aiAssistant
+const AiAutomationsPage = pages.aiAutomations
 const HackersPage = pages.hackers
 const NotFoundPage = pages.notFound
 
@@ -28,7 +29,7 @@ function MainLayout({ children }: { children: ReactNode }) {
 
 const publicRoutes = [
   { path: '/', Page: pages.home },
-  { path: '/packages', Page: pages.packages },
+  { path: '/websites', Page: pages.websites },
   { path: '/portfolio', Page: pages.portfolio },
   { path: '/portfolio/:slug', Page: pages.portfolioDetail },
   { path: '/blog', Page: pages.blog },
@@ -68,6 +69,22 @@ export default function AppRoutes() {
           element={
             <MainLayout>
               <AiAssistantPage />
+            </MainLayout>
+          }
+        />
+        <Route
+          path="/ai-automations"
+          element={
+            <MainLayout>
+              <AiAutomationsPage />
+            </MainLayout>
+          }
+        />
+        <Route
+          path="/nl/ai-automatiseringen"
+          element={
+            <MainLayout>
+              <AiAutomationsPage />
             </MainLayout>
           }
         />

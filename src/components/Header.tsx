@@ -95,12 +95,11 @@ export default function Header() {
 
   const navLinks: { path: string; label: string; newTab?: boolean }[] = [
     { path: '/', label: t('common.nav.home') },
-    { path: '/packages', label: t('common.nav.packages') },
-    { path: '/portfolio', label: t('common.nav.portfolio') },
-    { path: '/how-it-works', label: t('common.nav.howItWorks') },
-    { path: '/about', label: t('common.nav.about') },
     { path: '/ai-assistant', label: t('common.nav.aiAssistant') },
+    { path: '/ai-automations', label: t('common.nav.aiAutomations') },
     { path: '/ai-talks', label: t('common.nav.workshops'), newTab: true },
+    { path: '/portfolio', label: t('common.nav.portfolio') },
+    { path: '/about', label: t('common.nav.about') },
   ]
 
   const isActive = (path: string) => pathWithoutLocale === path

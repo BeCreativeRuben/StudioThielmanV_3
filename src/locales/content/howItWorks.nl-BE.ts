@@ -1,83 +1,81 @@
-export const howItWorksNl = {
+import type { howItWorksEn } from './howItWorks.en'
+
+export const howItWorksNl: typeof howItWorksEn = {
   hero: {
-    label: 'HOE WE WERKEN',
-    title: 'Van idee tot live website',
-    subtitle: 'Een helder proces: van eerste gesprek tot oplevering — en nazorg daarna.',
+    label: 'WERKWIJZE',
+    title: 'Van scan tot livegang',
+    subtitle: 'Een helder proces voor AI-assistenten en automatisaties — en voor een website als je die nodig hebt.',
+  },
+  processSection: {
+    label: 'HET PROCES',
+    title: 'Vier stappen',
+    subtitle: 'Praktisch: systemen begrijpen, vast voorstel, bouwen, beheren.',
   },
   steps: [
     {
-      number: '1',
-      title: 'Kennismaking',
+      title: 'Scan',
       description:
-        'We bespreken je doelen en visie. Bij een goede match reserveren we je plaats en starten we.',
+        'We bekijken je documenten, tools en knelpunten — met toegang waar nodig. Je krijgt een analyse en een vast voorstel.',
     },
     {
-      number: '2',
-      title: 'Richting',
+      title: 'Voorstel',
       description:
-        'Jij deelt input; wij de strategie. Diep in je doelgroep en functionele vereisten.',
+        'Duidelijke scope: assistent, automatisaties, website, of een mix. Prijzen staan vast in het voorstel. Geen pakkettheater.',
     },
     {
-      number: '3',
-      title: 'Design',
+      title: 'Bouw',
       description:
-        'Je merk vertaald naar een visueel voorstel dat esthetiek koppelt aan bedrijfsdoelen.',
+        'We configureren, koppelen en leiden op. Voor de interne AI-assistent: tot drie standaardkoppelingen en opleiding voor het team.',
     },
     {
-      number: '4',
-      title: 'Oplevering',
+      title: 'Beheer',
       description:
-        'Ontwikkeling, launch en ondersteuning — zodat je site blijft meegroeien.',
+        'Monitoring, updates en support. Voor de assistent: beheer met Nexora, persoonlijke reactie op werkdagen.',
     },
   ],
-  processSection: {
-    label: 'HET PROCES',
-    title: 'Zo werken we',
-    subtitle: 'Een gestroomlijnd proces om je snel en efficiënt online te krijgen.',
-  },
   timelineSection: {
-    label: 'DOORLOOPTIJD',
-    title: 'Verwachte doorlooptijden',
-    subtitle: 'Realistische planning op basis van je gekozen formule.',
-    mostPopular: 'MEEST GEKOZEN',
+    label: 'TIMING',
+    title: 'Typische doorlooptijden',
+    subtitle: 'Indicatief. Je voorstel bevestigt de kalender.',
+    mostPopular: 'Kernproduct',
   },
+  timelines: [
+    { package: 'Scan', duration: 'Binnen 1 week', description: 'Ca. 2 dagen werk; oplevering binnen een week' },
+    {
+      package: 'Bouw AI-assistent',
+      duration: 'Binnen 4 weken',
+      description: 'Livegang na bouw, opleiding inbegrepen',
+      highlighted: true,
+    },
+    { package: 'Automatisaties / website', duration: 'Na scan', description: 'Begroot in het voorstel — geen verzonnen pakketdagen' },
+  ],
   faqSection: {
     label: 'FAQ',
     title: 'Veelgestelde vragen',
-    subtitle: 'Alles wat je moet weten over onze aanpak.',
+    subtitle: 'Korte antwoorden. Details staan op de aanbodpagina’s.',
   },
-  timelineTitle: 'Typische doorlooptijden',
-  timelines: [
-    { package: 'Starter', duration: '1-2 weken', description: 'Eenvoudige sites met statische pagina\'s' },
-    { package: 'Growth', duration: '2-4 weken', description: 'Dynamische sites met CMS', highlighted: true },
-    { package: 'Pro Max', duration: '4-6 weken', description: 'Complex met e-commerce en AI' },
-  ],
-  faqTitle: 'Veelgestelde vragen',
   faqs: [
     {
-      question: 'Hoe lang duurt een website?',
-      answer: 'We passen ons altijd aan jouw wensen aan. Richtlijnen — Starter: 1–2 weken, Growth: 2–4 weken, Pro Max: 4–6 weken — maar heb je hem in een week nodig? Dan regelen we dat. Kwaliteit blijft gegarandeerd.',
+      question: 'Waar starten we?',
+      answer: 'Met een scan. Je krijgt een concreet voorstel zonder verplichting tot vervolg. Boek via Cal.com op deze site.',
     },
     {
-      question: 'Moet ik technisch zijn?',
-      answer: 'Nee. Wij doen de techniek. Jij levert content, beelden en feedback.',
+      question: 'Zijn klantgegevens veilig?',
+      answer:
+        'De interne AI-assistent draait standaard lokaal (of op een privé EU-server). Publieke AI-tools zijn geen dump voor dossiers onder beroepsgeheim.',
     },
     {
-      question: 'Werken jullie in mijn taal?',
-      answer: 'Ja — Nederlands, Engels, Frans en meer. Geef je voorkeur door bij het gesprek.',
+      question: 'Bouwen jullie nog websites?',
+      answer: 'Ja, als bijzaak — met AI-chat, slimme intake en opvolging waar dat helpt. Prijs op aanvraag.',
     },
     {
-      question: 'Kan ik later nog wijzigingen vragen?',
-      answer: 'Alle formules bevatten support. Growth en Pro Max bieden uitgebreidere updates.',
-    },
-    {
-      question: 'Ben ik eigenaar van mijn website?',
-      answer: 'Ja. De site is van jou. Verhuizen kan, maar bij ons blijf je optimaal ondersteund.',
+      question: 'En workshops?',
+      answer: 'Hands-on workshops en lezingen blijven beschikbaar als instap. Zie AI-lezingen & workshops.',
     },
   ],
   cta: {
-    title: 'Klaar om te starten?',
-    subtitle: 'Boek een gratis kennismakingsgesprek — vrijblijvend en helder.',
-    button: 'Plan een gesprek',
+    title: 'Klaar voor een scan?',
+    subtitle: 'Boek een gesprek en we brengen in kaart waar je tijd wint.',
+    button: 'Boek je scan',
   },
 }

@@ -17,7 +17,7 @@ export const reviewsEn = {
   },
   cta: {
     title: 'Work with us',
-    body: 'Want results like these? Let’s talk about your site.',
-    button: 'Book a free discovery call',
+    body: 'Want results like these? Book a scan and we’ll map the next step.',
+    button: 'Book your scan',
   },
 }

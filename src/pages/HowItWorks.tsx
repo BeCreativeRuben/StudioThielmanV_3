@@ -1,7 +1,7 @@
 import { motion, AnimatePresence } from 'framer-motion'
 import { useState } from 'react'
+import BookCallLink from '../components/BookCallLink'
 import Button from '../components/Button'
-import LocalizedLink from '../i18n/LocalizedLink'
 import { useLocale } from '../i18n/LocaleProvider'
 
 const stepIcons = [
@@ -243,11 +243,11 @@ export default function HowItWorks() {
         >
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">{h.cta.title}</h2>
           <p className="text-lg text-white/80 mb-8">{h.cta.subtitle}</p>
-          <LocalizedLink to="/contact#contact-form">
+          <BookCallLink notes="How we work — book a scan" metadata={{ source: 'how-it-works' }}>
             <Button variant="cta" size="lg">
               {h.cta.button}
             </Button>
-          </LocalizedLink>
+          </BookCallLink>
         </motion.div>
       </section>
     </div>

@@ -17,7 +17,7 @@ export const reviewsNl = {
   },
   cta: {
     title: 'Samenwerken',
-    body: 'Wil jij ook zo’n resultaat? Laten we over je site praten.',
-    button: 'Plan een gratis kennismaking',
+    body: 'Wil jij ook zo’n resultaat? Boek een scan en we zetten de volgende stap uit.',
+    button: 'Boek je scan',
   },
 }

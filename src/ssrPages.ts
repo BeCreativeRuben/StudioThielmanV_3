@@ -4,7 +4,7 @@
  */
 import { registerPage } from './routePages'
 import Home from './pages/Home'
-import Packages from './pages/Packages'
+import Websites from './pages/Websites'
 import Portfolio from './pages/Portfolio'
 import PortfolioDetail from './pages/PortfolioDetail'
 import Blog from './pages/Blog'
@@ -22,10 +22,11 @@ import AiTalks from './pages/AiTalks'
 import GroupWorkshop from './pages/GroupWorkshop'
 import Masterclass from './pages/Masterclass'
 import AiAssistant from './pages/AiAssistant'
+import AiAutomations from './pages/AiAutomations'
 import NotFound from './pages/NotFound'
 
 registerPage('home', Home)
-registerPage('packages', Packages)
+registerPage('websites', Websites)
 registerPage('portfolio', Portfolio)
 registerPage('portfolioDetail', PortfolioDetail)
 registerPage('blog', Blog)
@@ -43,4 +44,5 @@ registerPage('aiTalks', AiTalks)
 registerPage('groupWorkshop', GroupWorkshop)
 registerPage('masterclass', Masterclass)
 registerPage('aiAssistant', AiAssistant)
+registerPage('aiAutomations', AiAutomations)
 registerPage('notFound', NotFound)

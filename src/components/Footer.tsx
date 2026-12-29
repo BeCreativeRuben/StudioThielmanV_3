@@ -54,7 +54,7 @@ export default function Footer() {
                 </LocalizedLink>
               </li>
               <li>
-                <LocalizedLink to="/packages" className="inline-flex items-center min-h-6 py-1 text-body text-white/80 hover:text-white transition-colors">
+                <LocalizedLink to="/#offer" className="inline-flex items-center min-h-6 py-1 text-body text-white/80 hover:text-white transition-colors">
                   {t('common.footer.services')}
                 </LocalizedLink>
               </li>
@@ -86,28 +86,13 @@ export default function Footer() {
             <h4 className="text-h4 text-white font-semibold mb-4">{t('common.footer.services')}</h4>
             <ul className="space-y-3">
               <li>
-                <LocalizedLink to="/#service-custom-web" className="inline-flex items-center min-h-6 py-1 text-body text-white/80 hover:text-white transition-colors">
-                  {t('common.footer.customWeb')}
-                </LocalizedLink>
-              </li>
-              <li>
-                <LocalizedLink to="/#service-branding" className="inline-flex items-center min-h-6 py-1 text-body text-white/80 hover:text-white transition-colors">
-                  {t('common.footer.branding')}
-                </LocalizedLink>
-              </li>
-              <li>
-                <LocalizedLink to="/#service-seo" className="inline-flex items-center min-h-6 py-1 text-body text-white/80 hover:text-white transition-colors">
-                  {t('common.footer.seo')}
-                </LocalizedLink>
-              </li>
-              <li>
-                <LocalizedLink to="/#service-ecommerce" className="inline-flex items-center min-h-6 py-1 text-body text-white/80 hover:text-white transition-colors">
-                  {t('common.footer.ecommerce')}
-                </LocalizedLink>
-              </li>
-              <li>
                 <LocalizedLink to="/ai-assistant" className="inline-flex items-center min-h-6 py-1 text-body text-white/80 hover:text-white transition-colors">
                   {t('common.footer.aiAssistant')}
+                </LocalizedLink>
+              </li>
+              <li>
+                <LocalizedLink to="/ai-automations" className="inline-flex items-center min-h-6 py-1 text-body text-white/80 hover:text-white transition-colors">
+                  {t('common.footer.aiAutomations')}
                 </LocalizedLink>
               </li>
               <li>
@@ -118,6 +103,11 @@ export default function Footer() {
               <li>
                 <LocalizedLink to="/ai-talks" className="inline-flex items-center min-h-6 py-1 text-body text-white/80 hover:text-white transition-colors">
                   {t('common.footer.aiTalks')}
+                </LocalizedLink>
+              </li>
+              <li>
+                <LocalizedLink to="/websites" className="inline-flex items-center min-h-6 py-1 text-body text-white/80 hover:text-white transition-colors">
+                  {t('common.footer.websites')}
                 </LocalizedLink>
               </li>
             </ul>
@@ -153,16 +143,16 @@ export default function Footer() {
         <div className="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 pr-20 md:pr-24">
           <div className="text-body-sm text-white/60">{copyright}</div>
           <div className="flex gap-6 flex-wrap justify-center relative z-10">
-            <LocalizedLink to="/privacy" className="inline-flex items-center min-h-6 py-1 text-body-sm text-white/60 hover:text-white transition-colors">
+            <LocalizedLink to="/privacy" className="text-body-sm text-white/60 hover:text-white transition-colors">
               {t('common.footer.privacy')}
             </LocalizedLink>
-            <LocalizedLink to="/terms" className="inline-flex items-center min-h-6 py-1 text-body-sm text-white/60 hover:text-white transition-colors">
+            <LocalizedLink to="/terms" className="text-body-sm text-white/60 hover:text-white transition-colors">
               {t('common.footer.terms')}
             </LocalizedLink>
             <button
               type="button"
               onClick={openCookiePreferences}
-              className="inline-flex items-center min-h-6 py-1 text-body-sm text-white/60 hover:text-white transition-colors relative z-10"
+              className="text-body-sm text-white/60 hover:text-white transition-colors"
             >
               {t('common.footer.cookies')}
             </button>

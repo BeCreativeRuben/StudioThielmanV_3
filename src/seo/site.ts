@@ -1,8 +1,8 @@
 export const SITE_URL = 'https://studiothielman.com'
 export const SITE_NAME = 'Studio Thielman'
-export const SITE_TAGLINE = 'Professional Websites Starting at €25/month'
+export const SITE_TAGLINE = 'AI assistants and automations for SMEs'
 export const DEFAULT_DESCRIPTION =
-  'Professional websites for Belgian businesses. Custom web design, SEO, and AI integrations from €25/month. Book your free discovery call.'
+  'Private internal AI assistants and custom automations for professional service SMEs. Book your scan with Studio Thielman.'
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image.png`
 
 export const BUSINESS = {

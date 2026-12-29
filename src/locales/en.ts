@@ -1,5 +1,4 @@
 import { homeEn } from './content/home.en'
-import { packagesEn } from './content/packages.en'
 import { howItWorksEn } from './content/howItWorks.en'
 import { aboutEn } from './content/about.en'
 import { contactEn } from './content/contact.en'
@@ -13,12 +12,13 @@ import { groupWorkshopEn } from './content/groupWorkshop.en'
 import { masterclassEn } from './content/masterclass.en'
 import { reviewsEn } from './content/reviews.en'
 import { aiAssistantEn } from './content/aiAssistant.en'
+import { aiAutomationsEn } from './content/aiAutomations.en'
+import { websitesEn } from './content/websites.en'
 
 export const enMessages = {
   common: {
     nav: {
       home: 'Home',
-      packages: 'Packages',
       portfolio: 'Portfolio',
       blog: 'Blog',
       howItWorks: 'How we work',
@@ -27,17 +27,19 @@ export const enMessages = {
       contact: 'Contact',
       workshops: 'Workshops',
       aiAssistant: 'AI assistant',
+      aiAutomations: 'Automations',
+      websites: 'Websites',
     },
     cta: {
       bookCall: 'Book a Call',
       clientPortal: 'Client portal',
-      viewPackages: 'View Packages',
       getQuote: 'Get a Quote',
       learnMore: 'Learn More',
       discoverMore: 'Discover More',
       getStarted: 'Get Started',
       contactUs: 'Contact Us',
       readMore: 'Read More',
+      bookScan: 'Book your scan',
     },
     lang: {
       switchToNl: 'Nederlands (België)',
@@ -47,19 +49,17 @@ export const enMessages = {
     footer: {
       contactLabel: 'CONTACT US',
       contactUs: 'Contact Us',
-      tagline: 'From development to marketing, we bring your vision to life.',
+      tagline: 'AI assistants and automations for SMEs — private, practical, in your systems.',
       quickLinks: 'Quick Links',
       aboutUs: 'About Us',
       services: 'Services',
       projects: 'Projects',
       socialMedia: 'Social Media',
-      customWeb: 'Custom Web',
-      branding: 'Branding',
-      seo: 'SEO',
-      ecommerce: 'E-commerce',
       workshops: 'Workshops',
       aiTalks: 'AI Talks & Lectures',
       aiAssistant: 'Internal AI assistant',
+      aiAutomations: 'AI automations',
+      websites: 'Websites',
       copyright: '© {{year}} Studio Thielman. All rights reserved.',
       companyNumber: 'Company no.',
       privacy: 'Privacy Policy',
@@ -76,9 +76,9 @@ export const enMessages = {
     },
     notFound: {
       title: 'Page not found',
-      body: 'That page does not exist. Try the homepage, packages, or contact.',
+      body: 'That page does not exist. Try the homepage, the AI assistant, or contact.',
       home: 'Home',
-      packages: 'Packages',
+      aiAssistant: 'AI assistant',
       contact: 'Contact',
     },
     a11y: {
@@ -93,7 +93,6 @@ export const enMessages = {
     progress: 'Progress',
     keyBenefit: 'Key Benefit',
     whatsIncluded: "What's Included:",
-    viewPackagesArrow: 'View Packages →',
     contactDirectly: 'Contact directly →',
     pressEnter: 'Press Enter to send',
     projectImage: 'Project Image',
@@ -101,29 +100,29 @@ export const enMessages = {
   },
   seo: {
     siteName: 'Studio Thielman',
-    tagline: 'Professional Websites Starting at €25/month',
+    tagline: 'AI assistants and automations for SMEs',
     defaultDescription:
-      'Professional websites for businesses worldwide. Custom web design, SEO, and AI integrations from €25/month. Book your free discovery call.',
+      'Private internal AI assistants and custom automations for professional service SMEs. Book your scan with Studio Thielman.',
     routes: {
       '/': {
-        title: 'Professional websites from €25/month',
+        title: 'AI assistants & automations for SMEs',
         description:
-          'Professional websites for growing businesses. Custom web design, SEO, and AI integrations from €25/month.',
+          'Private internal AI assistants and automations for SMEs. Knowledge stays in your firm. Book your scan.',
       },
-      '/packages': {
-        title: 'Website Packages & Pricing',
+      '/websites': {
+        title: 'Websites with AI integrations',
         description:
-          'Compare Starter, Growth, and Pro Max website packages. Transparent pricing from €25/month.',
+          'Websites as a side offering: clear, fast sites with AI chat, smart intake and automated follow-up. Price on request.',
       },
       '/portfolio': {
         title: 'Portfolio & Case Studies',
         description:
-          'Explore websites built by Studio Thielman: portals, booking systems, portfolios, and platforms.',
+          'Selected work by Studio Thielman: portals, platforms, and AI-related builds.',
       },
       '/blog': {
         title: 'Blog & Insights',
         description:
-          'Articles on web design, SEO, AI, and online visibility for entrepreneurs and SMEs.',
+          'Articles on AI, automation, and online work for entrepreneurs and SMEs.',
       },
       '/current-projects': {
         title: 'Current Projects',
@@ -132,21 +131,21 @@ export const enMessages = {
       '/how-it-works': {
         title: 'How It Works',
         description:
-          'Our step-by-step process from discovery call to launch: strategy, design, development, and support.',
+          'From scan to go-live: how Studio Thielman scopes, builds and supports AI assistants and automations.',
       },
       '/reviews': {
         title: 'Client Reviews',
         description:
-          'Read what Studio Thielman clients say about our websites, process, and results.',
+          'Read what Studio Thielman clients say about our process and results.',
       },
       '/about': {
         title: 'About Us',
         description:
-          'Meet Studio Thielman — a web studio focused on professional, accessible, and results-driven websites.',
+          'Studio Thielman — AI assistants and automations for SMEs, from Lokeren, Belgium.',
       },
       '/contact': {
         title: 'Contact',
-        description: 'Book a free discovery call or send a message about the website you need.',
+        description: 'Book a scan or send a message about AI assistants, automations or a website.',
       },
       '/privacy': {
         title: 'Privacy Policy',
@@ -176,15 +175,20 @@ export const enMessages = {
         description:
           'Private internal AI for accounting firms, law firms and insurance brokers. Scan €1,500, build €6,500, managed €750/month excl. VAT.',
       },
+      '/ai-automations': {
+        title: 'Custom AI automations for SMEs',
+        description:
+          'Workflows, integrations, intake and follow-up for professional service SMEs. Price after a scan.',
+      },
     },
     structured: {
       areaServed: 'Worldwide',
       serviceDescription:
-        'Web design and development studio offering professional websites, SEO, and AI integrations.',
+        'Studio Thielman builds private internal AI assistants and custom automations for professional service SMEs.',
     },
   },
   home: homeEn,
-  packages: packagesEn,
+  websites: websitesEn,
   howItWorks: howItWorksEn,
   about: aboutEn,
   contact: contactEn,
@@ -198,4 +202,5 @@ export const enMessages = {
   masterclass: masterclassEn,
   reviews: reviewsEn,
   aiAssistant: aiAssistantEn,
+  aiAutomations: aiAutomationsEn,
 }

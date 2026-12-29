@@ -1,83 +1,79 @@
 export const howItWorksEn = {
   hero: {
     label: 'HOW WE WORK',
-    title: 'From Idea to Launch',
-    subtitle: 'A clear, proven process that takes you from first call to a live website — and beyond.',
+    title: 'From scan to go-live',
+    subtitle: 'A clear process for AI assistants and automations — and for a website when you need one.',
+  },
+  processSection: {
+    label: 'THE PROCESS',
+    title: 'Four steps',
+    subtitle: 'We keep it practical: understand your systems, propose a fixed scope, build, then manage.',
   },
   steps: [
     {
-      number: '1',
-      title: 'Discovery',
+      title: 'Scan',
       description:
-        "We'll have a call to discuss your goals and vision. If we're a solid match, we'll secure your spot and get started.",
+        'We look at your documents, tools and bottlenecks — with access where needed. You get an analysis and a fixed proposal.',
     },
     {
-      number: '2',
-      title: 'Direction',
+      title: 'Propose',
       description:
-        'You share the details; we build the strategy. We dive deep into your audience and requirements.',
+        'Clear scope: assistant, automations, website, or a mix. Prices are fixed in the proposal. No package theatre.',
     },
     {
-      number: '3',
-      title: 'Design',
+      title: 'Build',
       description:
-        'We translate your brand into a custom visual proposal where objectives meet intentional aesthetics.',
+        'We configure, connect and train. For the internal AI assistant this includes up to three standard integrations and team training.',
     },
     {
-      number: '4',
-      title: 'Delivery',
+      title: 'Manage',
       description:
-        'From development to launch and beyond — build, go live, and ongoing support to help you grow.',
+        'Monitoring, updates and support. For the assistant: managed hosting with Nexora, personal response on business days.',
     },
   ],
-  processSection: {
-    label: 'THE PROCESS',
-    title: 'How We Work',
-    subtitle: 'A streamlined process designed to get you online quickly and efficiently.',
-  },
   timelineSection: {
-    label: 'TIMELINE',
-    title: 'Timeline Expectations',
-    subtitle: 'Realistic timelines based on your chosen package.',
-    mostPopular: 'MOST POPULAR',
+    label: 'TIMING',
+    title: 'Typical timelines',
+    subtitle: 'Indicative. Your proposal confirms the calendar.',
+    mostPopular: 'Core product',
   },
+  timelines: [
+    { package: 'Scan', duration: 'Within 1 week', description: 'About 2 days of work; delivery within a week' },
+    {
+      package: 'AI assistant build',
+      duration: 'Within 4 weeks',
+      description: 'Go-live after build, training included',
+      highlighted: true,
+    },
+    { package: 'Automations / website', duration: 'After scan', description: 'Scoped in the proposal — no invented package days' },
+  ],
   faqSection: {
     label: 'FAQ',
-    title: 'Frequently Asked Questions',
-    subtitle: 'Everything you need to know about our process.',
+    title: 'Common questions',
+    subtitle: 'Short answers. Details live on the offer pages.',
   },
-  timelineTitle: 'Typical Timelines',
-  timelines: [
-    { package: 'Starter', duration: '1-2 weeks', description: 'Simple websites with static pages' },
-    { package: 'Growth', duration: '2-4 weeks', description: 'Dynamic sites with CMS and advanced features', highlighted: true },
-    { package: 'Pro Max', duration: '4-6 weeks', description: 'Complex sites with e-commerce and AI' },
-  ],
-  faqTitle: 'Common Questions',
   faqs: [
     {
-      question: 'How long does a website take?',
-      answer: 'We always adapt to what you need. Typical ranges — Starter: 1–2 weeks, Growth: 2–4 weeks, Pro Max: 4–6 weeks — but if you need it in a week, we’ve got you covered. Quality stays assured.',
+      question: 'Where do we start?',
+      answer: 'With a scan. You get a concrete proposal without obligation to continue. Book via Cal.com on this site.',
     },
     {
-      question: 'Do I need to know anything technical?',
-      answer: 'Not at all! We handle the technical side. You provide content, images, and feedback.',
+      question: 'Is client data safe?',
+      answer:
+        'The internal AI assistant runs locally by default (or on a private EU server). Public AI tools are not the dump for dossiers under professional secrecy.',
     },
     {
-      question: 'Can you work in my language?',
-      answer: 'Yes! We build websites in any language — tell us your preference during the call.',
+      question: 'Do you still build websites?',
+      answer: 'Yes, as a side offering — with AI chat, smart intake and follow-up where it helps. Price on request.',
     },
     {
-      question: 'What if I want to change things later?',
-      answer: 'All packages include support. Growth and Pro Max include more comprehensive updates.',
-    },
-    {
-      question: 'Will I own my website?',
-      answer: 'Yes, you own your website. You can move hosts if needed, though we recommend staying for support.',
+      question: 'What about workshops?',
+      answer: 'Hands-on workshops and talks remain available as an entry path. See AI talks & workshops.',
     },
   ],
   cta: {
-    title: 'Ready to get started?',
-    subtitle: "Book a free discovery call — no obligation, just clarity on your next steps.",
-    button: 'Book a Call',
+    title: 'Ready for a scan?',
+    subtitle: 'Book a call and we map where you save time.',
+    button: 'Book your scan',
   },
 }

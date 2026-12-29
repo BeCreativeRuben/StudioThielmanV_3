@@ -31,7 +31,7 @@ function createRoute(id: string, loader: Loader) {
 
 export const pages = {
   home: createRoute('home', () => import('./pages/Home')),
-  packages: createRoute('packages', () => import('./pages/Packages')),
+  websites: createRoute('websites', () => import('./pages/Websites')),
   portfolio: createRoute('portfolio', () => import('./pages/Portfolio')),
   portfolioDetail: createRoute('portfolioDetail', () => import('./pages/PortfolioDetail')),
   blog: createRoute('blog', () => import('./pages/Blog')),
@@ -49,6 +49,7 @@ export const pages = {
   groupWorkshop: createRoute('groupWorkshop', () => import('./pages/GroupWorkshop')),
   masterclass: createRoute('masterclass', () => import('./pages/Masterclass')),
   aiAssistant: createRoute('aiAssistant', () => import('./pages/AiAssistant')),
+  aiAutomations: createRoute('aiAutomations', () => import('./pages/AiAutomations')),
   notFound: createRoute('notFound', () => import('./pages/NotFound')),
 }
 
@@ -57,7 +58,7 @@ export type PageId = keyof typeof pages
 export function pageIdForPath(pathname: string): PageId {
   const path = stripLocalePrefix(pathname.split('?')[0].split('#')[0])
   if (path === '/') return 'home'
-  if (path === '/packages') return 'packages'
+  if (path === '/websites') return 'websites'
   if (path === '/portfolio') return 'portfolio'
   if (path.startsWith('/portfolio/')) return 'portfolioDetail'
   if (path === '/blog') return 'blog'
@@ -75,6 +76,7 @@ export function pageIdForPath(pathname: string): PageId {
   if (path === '/group-workshop') return 'groupWorkshop'
   if (path === '/ai-masterclass') return 'masterclass'
   if (path === '/ai-assistant') return 'aiAssistant'
+  if (path === '/ai-automations') return 'aiAutomations'
   return 'notFound'
 }
 

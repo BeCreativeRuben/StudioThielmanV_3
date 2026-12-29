@@ -16,19 +16,6 @@ import { BUSINESS } from '../seo/site'
 import { Helmet } from 'react-helmet-async'
 import { heroMedia, officeImage, rubenPortrait } from '../images/media'
 
-// Service Images - Using Unsplash placeholders that match each service theme
-const serviceImages = {
-  webDesign: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=640&h=320&fit=crop&q=70',
-  branding: 'https://images.unsplash.com/photo-1561070791-2526d30994b5?w=640&h=320&fit=crop&q=70',
-  seo: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=640&h=320&fit=crop&q=70',
-  ecommerce: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=640&h=320&fit=crop&q=70',
-  ai: 'https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=640&h=320&fit=crop&q=70',
-  cms: 'https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=640&h=320&fit=crop&q=70',
-  workshops: 'https://images.unsplash.com/photo-1531482615713-2afd69097998?w=640&h=320&fit=crop&q=70',
-}
-
-const serviceImageKeys = ['webDesign', 'branding', 'seo', 'ecommerce', 'ai', 'cms', 'workshops'] as const
-
 // Blog Countdown Component
 function BlogCountdown() {
   const { locale, messages } = useLocale()
@@ -193,7 +180,6 @@ export default function Home() {
   const { locale, messages, t } = useLocale()
   const h = messages.home
   const c = messages.common
-  const [expandedService, setExpandedService] = useState(0)
   const [showChatWidget, setShowChatWidget] = useState(false)
   const [showHelpMessage, setShowHelpMessage] = useState(false)
   const [message, setMessage] = useState('')
@@ -239,85 +225,32 @@ export default function Home() {
     return () => clearTimeout(timer)
   }, [])
 
-  // Handle hash navigation to services
+  // Handle hash navigation to offer / proof sections
   useEffect(() => {
     const handleHashNavigation = () => {
       const hash = location.hash || window.location.hash
-      if (hash) {
-        let serviceIndex = -1
-        let serviceId = ''
-        if (hash === '#service-custom-web') {
-          serviceIndex = 0
-          serviceId = 'custom-web'
-        } else if (hash === '#service-branding') {
-          serviceIndex = 1
-          serviceId = 'branding'
-        } else if (hash === '#service-seo') {
-          serviceIndex = 2
-          serviceId = 'seo'
-        } else if (hash === '#service-ecommerce') {
-          serviceIndex = 3
-          serviceId = 'ecommerce'
-        }
-
-        if (serviceIndex !== -1) {
-          const serviceItem = h.services.items[serviceIndex]
-          const isComingSoon = serviceItem && 'comingSoon' in serviceItem && serviceItem.comingSoon
-          if (isComingSoon) {
-            setTimeout(() => {
-              const element = document.getElementById(`service-${serviceId}`)
-              if (element) {
-                const headerOffset = 100
-                const elementPosition = element.getBoundingClientRect().top
-                const offsetPosition = elementPosition + window.pageYOffset - headerOffset
-                window.scrollTo({
-                  top: offsetPosition,
-                  behavior: 'smooth'
-                })
-              }
-            }, 100)
-            return
-          }
-          
-          // First expand the service
-          setExpandedService(serviceIndex)
-          
-          // Then scroll to it after a delay to ensure it's expanded
-          setTimeout(() => {
-            const element = document.getElementById(`service-${serviceId}`)
-            if (element) {
-              const headerOffset = 100
-              const elementPosition = element.getBoundingClientRect().top
-              const offsetPosition = elementPosition + window.pageYOffset - headerOffset
-              window.scrollTo({
-                top: offsetPosition,
-                behavior: 'smooth'
-              })
-            }
-          }, 500) // Delay to ensure accordion is fully expanded
-        }
-      }
+      if (!hash) return
+      const id = hash.replace(/^#/, '')
+      if (!id) return
+      setTimeout(() => {
+        const element = document.getElementById(id)
+        if (!element) return
+        const headerOffset = 100
+        const elementPosition = element.getBoundingClientRect().top
+        const offsetPosition = elementPosition + window.pageYOffset - headerOffset
+        window.scrollTo({ top: offsetPosition, behavior: 'smooth' })
+      }, 300)
     }
 
-    // Check hash on mount and when location changes (with delay to ensure DOM is ready)
     const timeoutId = setTimeout(handleHashNavigation, 300)
-
-    // Also listen for hash changes in the URL
     window.addEventListener('hashchange', handleHashNavigation)
-
     return () => {
       clearTimeout(timeoutId)
       window.removeEventListener('hashchange', handleHashNavigation)
     }
-  }, [location.hash, locale, h.services.items])
+  }, [location.hash, locale])
 
   const values = h.values.items
-
-  const services = h.services.items.map((item, index) => ({
-    ...item,
-    image: serviceImages[serviceImageKeys[index]],
-    comingSoon: 'comingSoon' in item ? Boolean((item as { comingSoon?: boolean }).comingSoon) : false,
-  }))
 
   // Function to handle sending message
   const handleSendMessage = async () => {
@@ -533,11 +466,11 @@ export default function Home() {
                 {h.hero.subtitle}
               </p>
               <div className="flex flex-col sm:flex-row gap-4 mb-8">
-                <BookCallLink>
-                  <Button size="lg" variant="cta">{c.cta.bookCall}</Button>
+                <BookCallLink notes={h.hero.bookingNote} metadata={{ source: 'home-hero' }}>
+                  <Button size="lg" variant="cta">{h.hero.primaryCta}</Button>
                 </BookCallLink>
-                <LocalizedLink to="/packages">
-                  <Button size="lg" variant="secondary">{c.cta.viewPackages}</Button>
+                <LocalizedLink to="/ai-assistant">
+                  <Button size="lg" variant="secondary">{h.hero.secondaryCta}</Button>
                 </LocalizedLink>
               </div>
               {/* Social Media Section */}
@@ -894,159 +827,121 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Services Section */}
-      <section id="services" className="py-20 bg-white">
+      {/* Offer layers */}
+      <section id="offer" className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-            {/* Left Content */}
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6 }}
-            >
-              <div className="text-sm text-text-secondary uppercase tracking-wider mb-4">{h.services.label}</div>
-              <h2 className="text-4xl md:text-5xl font-bold text-primary mb-6">
-                {h.services.title}
-              </h2>
-              <p className="text-body-lg text-text-primary mb-4">
-                {h.services.intro1}
-              </p>
-              <p className="text-body-lg text-text-primary mb-8">
-                {h.services.intro2}
-              </p>
-              <LocalizedLink to="/packages">
-                <Button variant="primary">{c.cta.getQuote}</Button>
-              </LocalizedLink>
-            </motion.div>
+          <motion.div
+            className="text-center mb-12"
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+          >
+            <div className="text-sm text-text-secondary uppercase tracking-wider mb-4">{h.offer.label}</div>
+            <h2 className="text-4xl md:text-5xl font-bold text-primary mb-4">{h.offer.title}</h2>
+            <p className="text-body-lg text-text-primary max-w-2xl mx-auto">{h.offer.intro}</p>
+          </motion.div>
 
-            {/* Right Content - Accordion */}
-            <div className="space-y-4">
-              {services.map((service, index) => (
-                <motion.div
-                  key={index}
-                  initial={{ opacity: 0, x: 30 }}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.6, delay: index * 0.1 }}
-                >
-                  <div
-                    id={`service-${index === 0 ? 'custom-web' : index === 1 ? 'branding' : index === 2 ? 'seo' : index === 3 ? 'ecommerce' : index === 4 ? 'ai-integrations' : index === 6 ? 'workshops' : `service-${index}`}`}
-                    className={`border border-border rounded-lg overflow-hidden transition-all duration-300 ${
-                      expandedService === index ? 'shadow-lg' : ''
-                    }`}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {h.offer.layers.map((layer, index) => (
+              <motion.div
+                key={layer.key}
+                id={`offer-${layer.key}`}
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.6, delay: index * 0.1 }}
+                className={`bg-white border-2 rounded-xl p-6 hover:shadow-lg transition-all duration-300 flex flex-col ${
+                  layer.primary ? 'border-cta shadow-lg' : 'border-gray-200'
+                }`}
+              >
+                <h3 className="text-2xl font-bold text-primary mb-3">{layer.title}</h3>
+                <p className="text-body-sm text-text-primary mb-4 flex-grow">{layer.description}</p>
+                <div className="text-sm font-semibold text-primary mb-4">{layer.meta}</div>
+                {'newTab' in layer && layer.newTab ? (
+                  <NewTabLocalizedLink to={layer.to} className="block">
+                    <Button variant={layer.primary ? 'cta' : 'outline'} size="sm" className="w-full">
+                      {layer.cta}
+                    </Button>
+                  </NewTabLocalizedLink>
+                ) : (
+                  <LocalizedLink to={layer.to}>
+                    <Button variant={layer.primary ? 'cta' : 'outline'} size="sm" className="w-full">
+                      {layer.cta}
+                    </Button>
+                  </LocalizedLink>
+                )}
+              </motion.div>
+            ))}
+          </div>
+
+          <motion.div
+            id="websites"
+            className="mt-12 border border-border rounded-xl p-6 md:p-8 bg-gray-50"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+          >
+            <div className="text-sm text-text-secondary uppercase tracking-wider mb-2">{h.websitesTeaser.label}</div>
+            <h3 className="text-2xl md:text-3xl font-bold text-primary mb-3">{h.websitesTeaser.title}</h3>
+            <p className="text-body text-text-primary mb-6 max-w-3xl">{h.websitesTeaser.body}</p>
+            <LocalizedLink to={h.websitesTeaser.to}>
+              <Button variant="outline" size="md">
+                {h.websitesTeaser.cta}
+              </Button>
+            </LocalizedLink>
+          </motion.div>
+        </div>
+      </section>
+
+      {/* Proof */}
+      <section id="proof" className="py-20 bg-gray-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <motion.div
+            className="text-center mb-12"
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+          >
+            <div className="text-sm text-text-secondary uppercase tracking-wider mb-4">{h.proof.label}</div>
+            <h2 className="text-4xl md:text-5xl font-bold text-primary mb-4">{h.proof.title}</h2>
+            <p className="text-body-lg text-text-primary max-w-3xl mx-auto">{h.proof.intro}</p>
+          </motion.div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {h.proof.items.map((item, index) => (
+              <motion.div
+                key={item.title}
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.6, delay: index * 0.1 }}
+                className="bg-white border border-gray-200 rounded-xl p-6 flex flex-col"
+              >
+                <h3 className="text-xl font-bold text-primary mb-3">{item.title}</h3>
+                <p className="text-body-sm text-text-primary mb-6 flex-grow">{item.body}</p>
+                {'href' in item && item.href === 'external-portal' ? (
+                  <a
+                    href={BUSINESS.clientPortalLogin}
+                    target="_blank"
+                    rel="noopener"
+                    className="inline-flex"
                   >
-                    <button
-                      onClick={() => !service.comingSoon && setExpandedService(expandedService === index ? -1 : index)}
-                      className="w-full px-6 py-4 flex items-center justify-between text-left hover:bg-accent transition-colors"
-                      disabled={service.comingSoon}
-                    >
-                      <span className="text-h4 text-primary font-semibold flex items-center gap-3">
-                        ({String(index + 1).padStart(2, '0')}) {service.title}
-                        {service.comingSoon && (
-                          <span className="text-xs bg-gray-200 text-gray-700 px-2 py-1 rounded-full font-medium">
-                            {c.comingSoon}
-                          </span>
-                        )}
-                      </span>
-                      {!service.comingSoon && (
-                        <svg
-                          className={`w-6 h-6 text-primary transition-transform ${
-                            expandedService === index ? 'rotate-180' : ''
-                          }`}
-                          fill="none"
-                          stroke="currentColor"
-                          viewBox="0 0 24 24"
-                        >
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-                        </svg>
-                      )}
-                    </button>
-                    <AnimatePresence>
-                      {expandedService === index && (
-                        <motion.div
-                          initial={{ height: 0, opacity: 0 }}
-                          animate={{ height: 'auto', opacity: 1 }}
-                          exit={{ height: 0, opacity: 0 }}
-                          transition={{ duration: 0.3, ease: 'easeInOut' }}
-                          className="overflow-hidden"
-                        >
-                          <div className="px-6 pb-6">
-                        <div className="bg-accent rounded-lg h-48 mb-4 overflow-hidden">
-                          <img
-                            src={service.image}
-                            alt={service.title}
-                            width={640}
-                            height={320}
-                            className="w-full h-full object-cover"
-                            loading="lazy"
-                            decoding="async"
-                          />
-                        </div>
-                        <p className="text-body text-text-primary mb-4 leading-relaxed">{service.description}</p>
-                        
-                        {service.benefits && (
-                          <div className="mb-4 p-3 bg-primary/5 border border-primary/20 rounded-lg">
-                            <div className="text-sm font-semibold text-primary mb-1">{c.keyBenefit}</div>
-                            <div className="text-body-sm text-text-primary">{service.benefits}</div>
-                          </div>
-                        )}
-                        
-                        {service.features.length > 0 && (
-                          <div className="mb-4">
-                            <div className="text-sm font-semibold text-primary mb-3">{c.whatsIncluded}</div>
-                            <ul className="space-y-2">
-                              {service.features.map((feature, idx) => (
-                                <li key={idx} className="text-body-sm text-text-primary flex items-start">
-                                  <span className="text-cta mr-2 mt-1 font-bold flex-shrink-0">✓</span>
-                                  <span>{feature}</span>
-                                </li>
-                              ))}
-                            </ul>
-                          </div>
-                        )}
-                        <div className="flex gap-3">
-                          {index === 6 ? (
-                            <NewTabLocalizedLink to="/ai-talks">
-                              <Button variant="outline" size="sm">
-                                {c.cta.learnMore}
-                              </Button>
-                            </NewTabLocalizedLink>
-                          ) : index === 4 ? (
-                            <LocalizedLink to="/ai-assistant">
-                              <Button variant="outline" size="sm">
-                                {c.cta.learnMore}
-                              </Button>
-                            </LocalizedLink>
-                          ) : (
-                            <LocalizedLink to="/packages">
-                              <Button variant="outline" size="sm">
-                                {c.viewPackagesArrow}
-                              </Button>
-                            </LocalizedLink>
-                          )}
-                          {index === 6 ? (
-                            <BookCallLink notes={h.workshopsTeaser.bookingNote} metadata={{ source: 'home-services-workshops' }}>
-                              <Button variant="primary" size="sm">{c.cta.bookCall}</Button>
-                            </BookCallLink>
-                          ) : index === 4 ? (
-                            <BookCallLink notes={messages.aiAssistant.cta.bookingNote} metadata={{ source: 'home-services-ai-assistant' }}>
-                              <Button variant="primary" size="sm">{messages.aiAssistant.cta.book}</Button>
-                            </BookCallLink>
-                          ) : (
-                            <LocalizedLink to="/contact#contact-form">
-                              <Button variant="primary" size="sm">{c.cta.getStarted}</Button>
-                            </LocalizedLink>
-                          )}
-                        </div>
-                          </div>
-                        </motion.div>
-                      )}
-                    </AnimatePresence>
-                  </div>
-                </motion.div>
-              ))}
-            </div>
+                    <Button variant="outline" size="sm">
+                      {item.cta}
+                    </Button>
+                  </a>
+                ) : 'to' in item && item.to ? (
+                  <LocalizedLink to={item.to}>
+                    <Button variant="outline" size="sm">
+                      {item.cta}
+                    </Button>
+                  </LocalizedLink>
+                ) : null}
+              </motion.div>
+            ))}
           </div>
         </div>
       </section>

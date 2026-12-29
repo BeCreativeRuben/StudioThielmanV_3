@@ -1,9 +1,14 @@
-export const homeNl = {
+import type { homeEn } from './home.en'
+
+export const homeNl: typeof homeEn = {
   hero: {
-    title: 'Innovatieve weboplossingen voor moderne ondernemingen',
+    title: "AI-assistenten en automatisaties voor kmo's",
     subtitle:
-      'Of je nu een starter bent, een gevestigde KMO of een groeiend bedrijf: wij helpen je online hoger te scoren in België en daarbuiten.',
+      'Kennis verspreid over mailboxen en mappen. Uren kwijt aan repetitief zoekwerk. Klantgegevens die niet naar publieke AI-tools mogen. Wij bouwen privé interne AI-assistenten en automatisaties die in je kantoor blijven.',
     connect: 'Volg ons',
+    primaryCta: 'Boek je scan',
+    secondaryCta: 'Bekijk de AI-assistent',
+    bookingNote: 'AI-assistent scan — Studio Thielman',
   },
   chat: {
     help: 'Kan ik helpen?',
@@ -20,9 +25,9 @@ export const homeNl = {
   },
   about: {
     label: 'OVER ONS',
-    title: 'Wij bouwen websites die werken.',
-    p1: 'Geen loze beloftes. Geen ruis. Wel heldere, effectieve websites die je bedrijf laten groeien.',
-    p2: 'We focussen op wat telt: jouw doelen, je doelgroep en resultaten die het verschil maken.',
+    title: 'Wij bouwen AI die in je kantoor blijft.',
+    p1: 'Geen loze beloftes. Geen publieke-cloud shortcuts met klantdossiers. Privé assistenten en automatisaties voor dienstverlenende kmo’s.',
+    p2: 'Studio Thielman focust op wat tijd wint: antwoorden uit je eigen documenten, workflows die vanzelf lopen, en een helder vervolg na een scan.',
     projects: 'Gerealiseerde projecten',
     reviews: 'reviews',
     quote: 'Thank you Ruben for integrating AI even more in our daily workflow.',
@@ -34,110 +39,74 @@ export const homeNl = {
   },
   portfolio: {
     label: 'ONS WERK',
-    title: 'Bekijk onze portfolio',
+    title: 'Geselecteerd werk',
   },
-  services: {
-    label: 'ONZE DIENSTEN',
-    title: 'Diensten die we aanbieden',
-    intro1: 'Volledige weboplossingen op maat van jouw bedrijf en markt.',
-    intro2: 'Van custom webdesign tot e-commerce en AI-integraties.',
+  offer: {
+    label: 'WAT WE AANBIEDEN',
+    title: 'Drie duidelijke lagen',
+    intro: 'Start bij het kernproduct, voeg automatisaties toe waar nodig, of begin met een workshop.',
+    layers: [
+      {
+        key: 'assistant',
+        title: 'Interne AI-assistent',
+        description:
+          'Privé antwoorden op je eigen dossiers en systemen. Lokaal gehost met partner Nexora. Voor boekhoudkantoren, advocaten en verzekeringsmakelaars.',
+        meta: 'Scan €1.500 · Bouw €6.500 · Beheer €750/maand · excl. btw',
+        cta: 'Bekijk het aanbod',
+        to: '/ai-assistant',
+        primary: true,
+      },
+      {
+        key: 'automations',
+        title: 'AI-automatisaties op maat',
+        description: 'Workflows, koppelingen, intake en opvolging — begroot op je stack na een scan.',
+        meta: 'Prijs na scan',
+        cta: 'Meer info',
+        to: '/ai-automations',
+        primary: false,
+      },
+      {
+        key: 'workshops',
+        title: 'AI-workshops & talks',
+        description: 'Hands-on sessies voor teams, 1:1-dagen en open workshops. Een praktische instap.',
+        meta: 'Van lezing tot incompany lab',
+        cta: 'Workshops & lezingen',
+        to: '/ai-talks',
+        primary: false,
+        newTab: true,
+      },
+    ],
+  },
+  websitesTeaser: {
+    label: 'WEBSITES',
+    title: 'Ook je website — met AI waar het helpt',
+    body: 'Websites zijn een bijzaak. Heldere, snelle sites met AI-chat, slimme intake en automatische opvolging. Prijs op aanvraag.',
+    cta: 'Website-details',
+    to: '/websites',
+  },
+  proof: {
+    label: 'BEWIJS',
+    title: 'Zo werkt deze site',
+    intro:
+      'Deze website gebruikt hetzelfde idee dat we verkopen: AI die bezoekers helpt zonder je data op een publieke chatbot te gooien. De chat-pill op deze site draait via Tinrate — een bestaande embed, geen nieuwe backend.',
     items: [
       {
-        title: 'Custom webdesign',
-        description:
-          'Unieke, responsive websites op maat van je merk. Elke site wordt van nul opgebouwd zodat je opvalt in Vlaanderen, Brussel en Wallonië.',
-        benefits: 'Een professionele site die snel laadt en perfect werkt op elk toestel.',
-        features: [
-          'Volledig responsive (mobiel, tablet, desktop)',
-          'UI/UX op maat van je merk',
-          'Snelle laadtijden en performance',
-          'Compatibel met alle browsers',
-          'Moderne animaties en interacties',
-          'Toegankelijkheid (WCAG 2.1 AA)',
-        ],
+        title: 'Klantenportaal met AI-intake',
+        body: 'Bestaande klanten werken via het Studio Thielman-portaal — inclusief AI-ondersteunde intake waar we dat hebben opgezet.',
+        cta: 'Klantenportaal',
+        href: 'external-portal',
       },
       {
-        title: 'Branding & grafisch design',
-        description:
-          'Complete branding: logo, kleuren, typografie en richtlijnen voor een herkenbare identiteit.',
-        benefits: 'Een merk dat klanten herkennen en vertrouwen.',
-        features: [
-          'Logo en merkidentiteit',
-          'Kleurenpalet en typografie',
-          'Brand style guide',
-          'Assets voor social media',
-          'Visitekaartjes en drukwerk',
-          'Consistentie over alle kanalen',
-        ],
+        title: 'Builders Battle — 2de plaats',
+        body: 'Bij Hackers & Ravers namen we de 2de plaats in de Builders Battle met de Caffeinated Robo Ravers — bouwen onder druk, geen slides.',
+        cta: 'Bekijk de case',
+        to: '/hackers-and-ravers',
       },
       {
-        title: 'SEO & digitale marketing',
-        description:
-          'Meer zichtbaarheid in Google voor Belgische zoekopdrachten. Bewezen SEO-strategieën voor organisch verkeer.',
-        benefits: 'Hoger scoren in zoekresultaten en meer gekwalificeerde leads.',
-        features: [
-          'On-page SEO',
-          'Keywordonderzoek',
-          'Contentoptimalisatie',
-          'Technische SEO-audits',
-          'Google Analytics',
-          'Maandelijkse rapporten',
-          'Lokale SEO (België)',
-          'Linkbuilding',
-        ],
-      },
-      {
-        title: 'E-commerce',
-        description:
-          'Verkoop online met een vlotte shopervaring. Webshops die bezoekers omzetten in klanten.',
-        benefits: 'Een webshop die makkelijk te beheren is en gericht is op conversie.',
-        features: [
-          'Shopify, WooCommerce of maatwerk',
-          'Productcatalogus',
-          'Betaalintegraties',
-          'Voorraadbeheer',
-          'Orderopvolging',
-          'Mobiele checkout',
-        ],
-      },
-      {
-        title: 'AI-integraties',
-        description:
-          'Een privé interne AI-assistent voor dienstverlenende kmo’s — boekhoudkantoren, advocaten en verzekeringsmakelaars. Op je eigen documenten en systemen, lokaal gehost met partner Nexora.',
-        benefits: 'Directe antwoorden uit je dossiers, zonder klantgegevens op publieke AI-tools te zetten.',
-        features: [
-          'Interne AI-assistent op je eigen documenten',
-          'Lokale hosting — data blijft in huis',
-          'Tot 3 standaardkoppelingen (o.a. Microsoft 365, SharePoint)',
-          'Opleiding, monitoring en doorlopende support',
-          'Scan, bouw en beheer in drie vaste stappen',
-        ],
-      },
-      {
-        title: 'CMS & contentbeheer',
-        description:
-          'Pas je website zelf aan zonder technische kennis. Intuïtieve CMS-oplossingen.',
-        benefits: 'Beheer je content zelfstandig en houd je site up-to-date.',
-        features: [
-          'Gebruiksvriendelijk dashboard',
-          'Pagina- en blogbeheer',
-          'Mediabibliotheek',
-          'Rollen en rechten',
-          'Training en documentatie',
-        ],
-      },
-      {
-        title: 'Workshops',
-        description:
-          'Hands-on AI-sessies — incompany voor teams, of 1:1 als je je eerste app of workflow vanaf nul wilt bouwen.',
-        benefits: 'Je team vertrekt met een herschreven routine, of jij loopt buiten met je eigen app. Geen demo-theater.',
-        features: [
-          'DCCFC-promptmodel (doel, context, constraints, format, check)',
-          'Lab: sneller leren',
-          'Lab: een terugkerende workflow herschrijven',
-          'Lab: eigen prompt-pack of mini-assistent',
-          'Grenzen, gewoontes, 7-dagenplan',
-        ],
+        title: 'Voorstel voor een fiscaal kantoor in de regio Antwerpen',
+        body: 'Samen met Nexora werkten we een privé lokale AI-assistent uit op hun eigen dossiers en kennisbank — volledig privé gehost. Geen verzonnen resultaten; wel het werk dat we afbakenden.',
+        cta: 'Interne AI-assistent',
+        to: '/ai-assistant',
       },
     ],
   },
@@ -183,25 +152,25 @@ export const homeNl = {
   values: {
     title: 'Waar we voor staan',
     items: [
-      { title: 'Professionaliteit', description: 'Vakmanschap zonder compromissen. Ons werk spreekt voor zich.' },
+      { title: 'Helderheid', description: 'Vaste stappen. Duidelijke prijzen waar we ze publiceren. Geen pakkettheater.' },
       {
-        title: 'Toegankelijkheid',
-        description: 'Enterprise-kwaliteit aan KMO-tarieven. Iedereen verdient een professionele website.',
+        title: 'Privacy eerst',
+        description: 'Klantgegevens blijven in je systemen of in de EU. Publieke AI-tools zijn geen dump.',
       },
       {
-        title: 'Innovatie',
-        description: 'AI-oplossingen die je een voorsprong geven. We blijven vooroplopen.',
+        title: 'Praktische AI',
+        description: 'Assistenten en automatisaties op het werk dat je al doet — geen demo’s die sterven na de kick-off.',
       },
       {
         title: 'Partnerschap',
-        description: 'Jouw groei is ons succes. Persoonlijke begeleiding inbegrepen.',
+        description: 'Scan, bouw, beheer. Persoonlijke support. Hardware en installatie met Nexora waar nodig.',
       },
     ],
   },
   blog: {
     label: 'BLOG',
     title: 'Onze expertinzichten',
-    subtitle: 'Praktische artikelen over webdesign, SEO en AI voor Belgische ondernemers.',
+    subtitle: 'Praktische artikelen over AI, automatisatie en online werken voor Belgische ondernemers.',
     days: 'Dagen',
     hours: 'Uren',
     minutes: 'Minuten',
@@ -223,5 +192,5 @@ export const homeNl = {
       default: '✨',
     },
   },
-  marquee: 'SAMEN BOUWEN WE DE TOEKOMST',
+  marquee: 'AI DIE IN JE KANTOOR BLIJFT',
 }

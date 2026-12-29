@@ -1,22 +1,22 @@
 export const aboutEn = {
   hero: {
     label: 'ABOUT US',
-    title: "We're Here to Make Web Simple",
-    subtitle: 'Building exceptional digital experiences with passion and expertise.',
+    title: 'AI that stays in your firm',
+    subtitle: 'Private assistants and automations for professional service SMEs — from Lokeren, Belgium.',
   },
   founder: {
     label: 'FOUNDER',
     name: 'Ruben Thielman',
     paragraphs: [
-      "I'm a passionate software and web developer dedicated to creating exceptional digital experiences. With a focus on clean code, innovative solutions, and user-centered design, I bring ideas to life through technology.",
-      "My work combines technical expertise with creative problem-solving to deliver projects that make an impact. Whether it's building responsive web applications, developing robust software solutions, or crafting intuitive user interfaces, I approach each project with attention to detail and a commitment to excellence.",
-      'At 22 years old, I bring fresh energy and modern approaches to web development, ensuring your business gets cutting-edge solutions that actually work.',
+      "I'm Ruben Thielman. I build private AI assistants and automations that sit on your own documents and tools — not on public chatbots that shouldn't see client dossiers.",
+      'Studio Thielman focuses on professional service SMEs: accounting firms, law firms, insurance brokers. Clear steps: scan, build, managed. Hardware and install with partner Nexora where needed.',
+      'Websites remain available as a side offering — often with AI intake and follow-up. Workshops and talks stay as a practical way in.',
     ],
   },
   story: {
     title: 'The Founder Story',
-    p1: 'Studio Thielman started with a simple belief: every business deserves a professional online presence — without enterprise prices or unnecessary complexity.',
-    p2: "Founded by Ruben Thielman, we're a Belgian web studio combining clean code, thoughtful design, and modern tools like AI to help businesses grow.",
+    p1: 'Studio Thielman started from a simple belief: SMEs deserve serious AI without dumping client data on public platforms.',
+    p2: 'Founded by Ruben Thielman in Lokeren, we combine practical AI, careful integrations, and clear proposals after a scan.',
   },
   teamSection: {
     label: 'OUR TEAM',

@@ -6,7 +6,8 @@ import type { AppLocale } from '../i18n/config'
  */
 export const OG_IMAGE_SECTIONS: Record<string, string> = {
   '/': 'home',
-  '/packages': 'packages',
+  '/websites': 'websites',
+  '/ai-automations': 'ai-automations',
   '/portfolio': 'portfolio',
   '/blog': 'blog',
   '/current-projects': 'current-projects',

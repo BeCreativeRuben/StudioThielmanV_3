@@ -2,7 +2,7 @@ export const contactEn = {
   hero: {
     label: 'GET IN TOUCH',
     title: "Let's Get Started",
-    subtitle: "Tell us about your project and we'll get back to you within 24 hours.",
+    subtitle: "Tell us what you need and we'll get back to you within 24 hours.",
   },
   info: {
     title: 'Get in Touch',
@@ -17,7 +17,7 @@ export const contactEn = {
     phone: 'Telephone *',
     businessDescription: 'Simple Business Description *',
     businessDescriptionHint: '(max 100 characters)',
-    package: 'Interested Package *',
+    package: 'What are you interested in? *',
     packageOtherPlaceholder: 'Please specify...',
     existingWebsite: 'Do you have an existing website?',
     websiteUrl: 'Website URL',
@@ -29,16 +29,17 @@ export const contactEn = {
     submit: 'Submit Form',
     submitting: 'Submitting...',
     packages: {
-      starter: 'Starter',
-      growth: 'Growth',
-      promax: 'Pro Max',
+      assistant: 'Internal AI assistant',
+      automations: 'AI automations',
+      workshops: 'Workshops & talks',
+      website: 'Website',
       other: 'Other',
     },
     errors: {
       required: 'This field is required',
       email: 'Please enter a valid email address',
-      package: 'Please select a package',
-      packageOther: 'Please specify your package interest',
+      package: 'Please select an option',
+      packageOther: 'Please specify your interest',
       privacyConsent: 'Please accept the privacy policy to continue',
     },
     submitError: 'Our system seems to be experiencing some issues at the moment. Contact us directly instead!',
@@ -47,6 +48,6 @@ export const contactEn = {
     title: 'Success!',
     message: "We've received your information. We'll get back to you within 24 hours.",
     home: 'Back to Home',
-    packages: 'View Packages',
+    assistant: 'View AI assistant',
   },
 }

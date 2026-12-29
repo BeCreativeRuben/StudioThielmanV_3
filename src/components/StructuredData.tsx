@@ -10,23 +10,6 @@ import { canonicalUrl } from '../seo/routes'
 import { blogDateToIso } from '../seo/dates'
 import { localizedPath } from '../i18n/paths'
 
-type Faq = { question: string; answer: string }
-
-function faqGraph(items: readonly Faq[]) {
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: items.map((item) => ({
-      '@type': 'Question',
-      name: item.question,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: item.answer,
-      },
-    })),
-  }
-}
-
 export default function StructuredData() {
   const { pathname } = useLocation()
   const { locale, messages } = useLocale()
@@ -93,10 +76,6 @@ export default function StructuredData() {
   }
 
   const graphs: object[] = [organization, website, professionalService]
-
-  if (path === '/packages') {
-    graphs.push(faqGraph(messages.packages.faqs))
-  }
 
   const portfolioMatch = path.match(/^\/portfolio\/([^/]+)$/)
   if (portfolioMatch) {

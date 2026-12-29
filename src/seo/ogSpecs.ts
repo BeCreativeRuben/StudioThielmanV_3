@@ -4,8 +4,9 @@ import { OG_IMAGE_SECTIONS } from './ogImages'
 import { localizedPath } from '../i18n/paths'
 
 const LABELS: Record<string, { en: string; nl: string }> = {
-  home: { en: 'Web studio · Belgium', nl: 'Webstudio · België' },
-  packages: { en: 'Packages & pricing', nl: 'Pakketten & prijzen' },
+  home: { en: 'AI for SMEs · Belgium', nl: "AI voor kmo's · België" },
+  websites: { en: 'Websites with AI', nl: 'Websites met AI' },
+  'ai-automations': { en: 'AI automations', nl: 'AI-automatisaties' },
   portfolio: { en: 'Portfolio', nl: 'Portfolio' },
   blog: { en: 'Blog & insights', nl: 'Blog & inzichten' },
   'current-projects': { en: 'Current projects', nl: 'Lopende projecten' },
@@ -41,7 +42,11 @@ export function getOgSpecs() {
               ? m.masterclass.hero.title
               : slug === 'ai-assistant'
                 ? m.aiAssistant.hero.title
-                : route?.title ?? m.seo.tagline
+                : slug === 'ai-automations'
+                  ? m.aiAutomations.hero.title
+                  : slug === 'websites'
+                    ? m.websites.hero.title
+                    : route?.title ?? m.seo.tagline
       specs.push({ slug, lang, label: LABELS[slug]?.[lang] ?? slug, title, path: localizedPath(path, locale) })
     }
   }
