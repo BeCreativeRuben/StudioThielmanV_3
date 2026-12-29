@@ -4,7 +4,7 @@ import { join } from 'node:path'
 const SITE_URL = 'https://studiothielman.com'
 const NL_PREFIX = '/nl'
 /** Keep in sync with NL_SLUGS in src/i18n/paths.ts */
-const NL_SLUGS = { '/group-workshop': '/groepsworkshop', '/ai-masterclass': '/masterclass-ai' }
+const NL_SLUGS = { '/group-workshop': '/groepsworkshop', '/ai-masterclass': '/masterclass-ai', '/ai-assistant': '/ai-assistent' }
 const nlPath = (p) => (p === '/' ? NL_PREFIX : `${NL_PREFIX}${NL_SLUGS[p] ?? p}`)
 const EN_FROM_NL = Object.fromEntries(Object.entries(NL_SLUGS).map(([en, nl]) => [nl, en]))
 
@@ -21,6 +21,7 @@ const staticPaths = [
   '/ai-talks',
   '/group-workshop',
   '/ai-masterclass',
+  '/ai-assistant',
   '/privacy',
   '/terms',
 ]

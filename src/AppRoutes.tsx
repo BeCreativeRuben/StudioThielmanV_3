@@ -11,6 +11,7 @@ const AdminPage = pages.admin
 const AiTalksPage = pages.aiTalks
 const GroupWorkshopPage = pages.groupWorkshop
 const MasterclassPage = pages.masterclass
+const AiAssistantPage = pages.aiAssistant
 const HackersPage = pages.hackers
 const NotFoundPage = pages.notFound
 
@@ -54,6 +55,22 @@ export default function AppRoutes() {
         <Route path="/nl/groepsworkshop" element={<GroupWorkshopPage />} />
         <Route path="/ai-masterclass" element={<MasterclassPage />} />
         <Route path="/nl/masterclass-ai" element={<MasterclassPage />} />
+        <Route
+          path="/ai-assistant"
+          element={
+            <MainLayout>
+              <AiAssistantPage />
+            </MainLayout>
+          }
+        />
+        <Route
+          path="/nl/ai-assistent"
+          element={
+            <MainLayout>
+              <AiAssistantPage />
+            </MainLayout>
+          }
+        />
         <Route
           path="/hackers-and-ravers"
           element={

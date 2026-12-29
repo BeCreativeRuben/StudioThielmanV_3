@@ -99,6 +99,7 @@ export default function Header() {
     { path: '/portfolio', label: t('common.nav.portfolio') },
     { path: '/how-it-works', label: t('common.nav.howItWorks') },
     { path: '/about', label: t('common.nav.about') },
+    { path: '/ai-assistant', label: t('common.nav.aiAssistant') },
     { path: '/ai-talks', label: t('common.nav.workshops'), newTab: true },
   ]
 

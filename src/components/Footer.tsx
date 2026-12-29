@@ -106,6 +106,11 @@ export default function Footer() {
                 </LocalizedLink>
               </li>
               <li>
+                <LocalizedLink to="/ai-assistant" className="inline-flex items-center min-h-6 py-1 text-body text-white/80 hover:text-white transition-colors">
+                  {t('common.footer.aiAssistant')}
+                </LocalizedLink>
+              </li>
+              <li>
                 <NewTabLocalizedLink to="/ai-talks" className="inline-flex items-center min-h-6 py-1 text-body text-white/80 hover:text-white transition-colors">
                   {t('common.footer.workshops')}
                 </NewTabLocalizedLink>

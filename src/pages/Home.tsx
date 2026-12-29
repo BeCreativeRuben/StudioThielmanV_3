@@ -316,7 +316,7 @@ export default function Home() {
   const services = h.services.items.map((item, index) => ({
     ...item,
     image: serviceImages[serviceImageKeys[index]],
-    comingSoon: 'comingSoon' in item ? item.comingSoon : false,
+    comingSoon: 'comingSoon' in item ? Boolean((item as { comingSoon?: boolean }).comingSoon) : false,
   }))
 
   // Function to handle sending message
@@ -931,7 +931,7 @@ export default function Home() {
                   transition={{ duration: 0.6, delay: index * 0.1 }}
                 >
                   <div
-                    id={`service-${index === 0 ? 'custom-web' : index === 1 ? 'branding' : index === 2 ? 'seo' : index === 3 ? 'ecommerce' : index === 6 ? 'workshops' : `service-${index}`}`}
+                    id={`service-${index === 0 ? 'custom-web' : index === 1 ? 'branding' : index === 2 ? 'seo' : index === 3 ? 'ecommerce' : index === 4 ? 'ai-integrations' : index === 6 ? 'workshops' : `service-${index}`}`}
                     className={`border border-border rounded-lg overflow-hidden transition-all duration-300 ${
                       expandedService === index ? 'shadow-lg' : ''
                     }`}
@@ -1012,6 +1012,12 @@ export default function Home() {
                                 {c.cta.learnMore}
                               </Button>
                             </NewTabLocalizedLink>
+                          ) : index === 4 ? (
+                            <LocalizedLink to="/ai-assistant">
+                              <Button variant="outline" size="sm">
+                                {c.cta.learnMore}
+                              </Button>
+                            </LocalizedLink>
                           ) : (
                             <LocalizedLink to="/packages">
                               <Button variant="outline" size="sm">
@@ -1022,6 +1028,10 @@ export default function Home() {
                           {index === 6 ? (
                             <BookCallLink notes={h.workshopsTeaser.bookingNote} metadata={{ source: 'home-services-workshops' }}>
                               <Button variant="primary" size="sm">{c.cta.bookCall}</Button>
+                            </BookCallLink>
+                          ) : index === 4 ? (
+                            <BookCallLink notes={messages.aiAssistant.cta.bookingNote} metadata={{ source: 'home-services-ai-assistant' }}>
+                              <Button variant="primary" size="sm">{messages.aiAssistant.cta.book}</Button>
                             </BookCallLink>
                           ) : (
                             <LocalizedLink to="/contact#contact-form">

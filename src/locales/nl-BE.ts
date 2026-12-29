@@ -12,6 +12,7 @@ import { aiTalksNl } from './content/aiTalks.nl-BE'
 import { groupWorkshopNl } from './content/groupWorkshop.nl-BE'
 import { masterclassNl } from './content/masterclass.nl-BE'
 import { reviewsNl } from './content/reviews.nl-BE'
+import { aiAssistantNl } from './content/aiAssistant.nl-BE'
 
 export const nlBEMessages = {
   common: {
@@ -25,6 +26,7 @@ export const nlBEMessages = {
       reviews: 'Reviews',
       contact: 'Contact',
       workshops: 'Workshops',
+      aiAssistant: 'AI-assistent',
     },
     cta: {
       bookCall: 'Plan een gesprek',
@@ -57,6 +59,7 @@ export const nlBEMessages = {
       ecommerce: 'E-commerce',
       workshops: 'Workshops',
       aiTalks: 'AI-lezingen',
+      aiAssistant: 'Interne AI-assistent',
       copyright: '© {{year}} Studio Thielman. Alle rechten voorbehouden.',
       companyNumber: 'KBO',
       privacy: 'Privacybeleid',
@@ -168,6 +171,11 @@ export const nlBEMessages = {
         description:
           'Masterclass AI: agents, MCP, API’s en bouwen met AI. Eén mail zodra datum en locatie vastliggen.',
       },
+      '/ai-assistant': {
+        title: "Interne AI-assistent voor kmo's",
+        description:
+          'Privé interne AI voor boekhoudkantoren, advocaten en verzekeringsmakelaars. Scan €1.500, bouw €6.500, beheer €750/maand excl. btw.',
+      },
     },
     structured: {
       areaServed: 'België',
@@ -189,4 +197,5 @@ export const nlBEMessages = {
   groupWorkshop: groupWorkshopNl,
   masterclass: masterclassNl,
   reviews: reviewsNl,
+  aiAssistant: aiAssistantNl,
 }

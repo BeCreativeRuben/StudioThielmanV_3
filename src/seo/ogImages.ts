@@ -17,6 +17,7 @@ export const OG_IMAGE_SECTIONS: Record<string, string> = {
   '/ai-talks': 'ai-talks',
   '/group-workshop': 'group-workshop',
   '/ai-masterclass': 'ai-masterclass',
+  '/ai-assistant': 'ai-assistant',
   '/privacy': 'privacy',
   '/terms': 'terms',
 }

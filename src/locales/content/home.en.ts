@@ -103,16 +103,15 @@ export const homeEn = {
       {
         title: 'AI Integrations',
         description:
-          'Leverage artificial intelligence to automate tasks, improve customer service, and gain insights from your data.',
-        benefits: 'Save time and deliver smarter experiences with AI-powered tools.',
+          'A private internal AI assistant for professional service SMEs — accounting firms, law firms and insurance brokers. Built on your own documents and systems, hosted locally with partner Nexora.',
+        benefits: 'Direct answers from your dossiers, without putting client data on public AI tools.',
         features: [
-          'AI chatbots for customer support',
-          'Automated workflows (N8N, Zapier)',
-          'Content generation assistance',
-          'Data analysis and insights',
-          'Custom AI assistants',
+          'Internal AI assistant on your own documents',
+          'Local hosting — data stays in-house',
+          'Up to 3 standard integrations (e.g. Microsoft 365, SharePoint)',
+          'Training, monitoring and ongoing support',
+          'Scan, build and managed in three fixed steps',
         ],
-        comingSoon: true,
       },
       {
         title: 'CMS & Content Management',

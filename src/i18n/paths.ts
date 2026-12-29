@@ -4,6 +4,7 @@ import { AppLocale, DEFAULT_LOCALE, NL_ROUTE_PREFIX } from './config'
 export const NL_SLUGS: Record<string, string> = {
   '/group-workshop': '/groepsworkshop',
   '/ai-masterclass': '/masterclass-ai',
+  '/ai-assistant': '/ai-assistent',
 }
 const EN_FROM_NL_SLUG: Record<string, string> = Object.fromEntries(Object.entries(NL_SLUGS).map(([en, nl]) => [nl, en]))
 

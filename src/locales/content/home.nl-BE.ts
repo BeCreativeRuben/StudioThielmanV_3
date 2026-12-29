@@ -103,16 +103,15 @@ export const homeNl = {
       {
         title: 'AI-integraties',
         description:
-          'Automatiseer taken, verbeter klantenservice en haal inzichten uit je data met AI.',
-        benefits: 'Bespaar tijd en bied slimmere ervaringen met AI-tools.',
+          'Een privé interne AI-assistent voor dienstverlenende kmo’s — boekhoudkantoren, advocaten en verzekeringsmakelaars. Op je eigen documenten en systemen, lokaal gehost met partner Nexora.',
+        benefits: 'Directe antwoorden uit je dossiers, zonder klantgegevens op publieke AI-tools te zetten.',
         features: [
-          'AI-chatbots',
-          'Workflows (N8N, Zapier)',
-          'Content-ondersteuning',
-          'Data-analyse',
-          'Custom AI-assistenten',
+          'Interne AI-assistent op je eigen documenten',
+          'Lokale hosting — data blijft in huis',
+          'Tot 3 standaardkoppelingen (o.a. Microsoft 365, SharePoint)',
+          'Opleiding, monitoring en doorlopende support',
+          'Scan, bouw en beheer in drie vaste stappen',
         ],
-        comingSoon: true,
       },
       {
         title: 'CMS & contentbeheer',
