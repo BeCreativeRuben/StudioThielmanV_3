@@ -8,7 +8,7 @@ export const termsSectionsNl: LegalSection[] = [
         kind: 'ps',
         texts: [
           'Door de diensten van Studio Thielman ("wij", "ons" of "onze") te gebruiken of te raadplegen, gaat u akkoord met deze algemene voorwaarden. Als u niet akkoord gaat met deze voorwaarden, gebruik onze diensten dan niet.',
-          'Deze voorwaarden zijn van toepassing op alle diensten van Studio Thielman, waaronder maar niet beperkt tot webdesign, webontwikkeling, branding en digitale marketing.',
+          'Deze voorwaarden zijn van toepassing op alle diensten van Studio Thielman, waaronder maar niet beperkt tot webdesign, webontwikkeling, branding, digitale marketing, AI-assistenten en automatiseringen.',
         ],
       },
     ],
@@ -34,7 +34,7 @@ export const termsSectionsNl: LegalSection[] = [
       {
         kind: 'ps',
         texts: [
-          'Wij bieden webdesign, webontwikkeling, branding en digitale marketingdiensten aan zoals beschreven op onze website. Details over diensten, tijlijnen en deliverables worden vastgelegd in individuele projectovereenkomsten of dienstenpakketten.',
+          'Wij bieden webdesign, webontwikkeling, branding, digitale marketing, AI-assistenten en automatiseringen aan zoals beschreven op onze website. Details over diensten, tijlijnen en deliverables worden vastgelegd in individuele projectovereenkomsten of dienstenpakketten.',
           'Wij behouden ons het recht voor om elke dienst te allen tijde te wijzigen, op te schorten of stop te zetten met redelijke kennisgeving.',
         ],
       },
@@ -50,18 +50,19 @@ export const termsSectionsNl: LegalSection[] = [
       {
         kind: 'ul',
         items: [
-          'Voor eenmalige projecten: [Nader te bepalen - bijv. 50% voorschot bij akkoord, 50% bij oplevering]',
+          'Voor eenmalige projecten: 50% voorschot bij bestelling en 50% bij oplevering',
           'Voor maandelijkse pakketten: Betaling is maandelijks vooraf verschuldigd',
+          'Facturen zijn betaalbaar binnen 14 dagen na factuurdatum',
           'Alle prijzen zijn in EUR',
         ],
       },
       {
         kind: 'p',
-        text: '<strong>Late betaling:</strong> Als betaling niet binnen [X] dagen na de vervaldatum is ontvangen, behouden wij ons het recht voor om diensten op te schorten tot betaling is ontvangen. Late betalingen kunnen rente met zich meebrengen zoals toegestaan door de Belgische wet.',
+        text: '<strong>Late betaling:</strong> Als betaling na de vervaldatum uitblijft, sturen wij een schriftelijke herinnering. Blijft betaling daarna uit, dan is van rechtswege de wettelijke interest verschuldigd volgens de Belgische wet van 2 augustus 2002 betreffende de bestrijding van de betalingsachterstand bij handelstransacties, vermeerderd met de forfaitaire wettelijke invorderingskosten. Wij behouden ons het recht voor om diensten op te schorten tot de openstaande bedragen zijn ontvangen.',
       },
       {
         kind: 'p',
-        text: '<strong>Terugbetalingen:</strong> [Nader te bepalen - bijv. Terugbetalingen zijn mogelijk binnen 14 dagen na aanvang van de dienst als deze nog niet zijn geleverd. Zodra het werk is begonnen, zijn terugbetalingen naar ons goeddunken.]',
+        text: '<strong>Terugbetalingen:</strong> Voorschotten zijn niet terugbetaalbaar zodra het werk is begonnen. Voor reeds geleverd werk en voor reeds begonnen maanden van maandelijkse pakketten worden geen terugbetalingen gedaan.',
       },
     ],
   },
@@ -98,7 +99,7 @@ export const termsSectionsNl: LegalSection[] = [
       },
       {
         kind: 'p',
-        text: '<strong>Werkresultaat:</strong> Na volledige betaling gaat het eigendom van de definitieve deliverables (website, designs, code) over naar u. Wij behouden het recht om:',
+        text: '<strong>Werkresultaat:</strong> Na volledige betaling gaat het eigendom van de definitieve deliverables voor websites, branding en design (met inbegrip van de bijhorende code) over naar u. Wij behouden het recht om:',
       },
       {
         kind: 'ul',
@@ -107,6 +108,10 @@ export const termsSectionsNl: LegalSection[] = [
           'Kopieën te bewaren voor onze administratie',
           'Bestaande code, templates of tools die wij bezitten te gebruiken',
         ],
+      },
+      {
+        kind: 'p',
+        text: '<strong>AI-assistenten, automatiseringen en beheerde software:</strong> Voor AI-assistenten, automatiseringen en andere beheerde software of abonnementen geldt, wanneer een offerte of projectspecifieke overeenkomst dat bepaalt, een uitzondering op de regel hierboven. Studio Thielman behoudt dan het eigendom van de software, de configuratie en herbruikbare componenten. U krijgt een gebruiksrecht voor de duur van de overeenkomst. Uw data blijft altijd van u. Projectspecifieke overeenkomsten hebben voorrang, zoals bepaald in artikel 15.',
       },
       {
         kind: 'p',
@@ -163,8 +168,8 @@ export const termsSectionsNl: LegalSection[] = [
       {
         kind: 'ul',
         items: [
-          'Voor maandelijkse pakketten: [Nader te bepalen - bijv. 30 dagen schriftelijke opzeg vereist]',
-          'Voor eenmalige projecten: [Nader te bepalen - bijv. Opzegging na start van het werk resulteert in betaling voor reeds uitgevoerd werk]',
+          'Voor maandelijkse pakketten: schriftelijke opzeg met een opzegtermijn van één maand, tegen het einde van een kalendermaand, tenzij een projectspecifieke overeenkomst een minimumlooptijd bepaalt',
+          'Voor eenmalige projecten: bij opzegging door de klant na de start van het werk wordt het reeds uitgevoerde werk gefactureerd en blijft het voorschot behouden',
           'Geen terugbetalingen voor reeds geleverde diensten',
         ],
       },
@@ -247,7 +252,7 @@ export const termsSectionsNl: LegalSection[] = [
     blocks: [
       {
         kind: 'p',
-        text: 'Deze algemene voorwaarden, samen met eventuele projectspecifieke overeenkomsten of dienstenpakketten, vormen de volledige overeenkomst tussen u en Studio Thielman met betrekking tot het gebruik van onze diensten en vervangen alle eerdere overeenkomsten en afspraken.',
+        text: 'Deze algemene voorwaarden, samen met eventuele projectspecifieke overeenkomsten of dienstenpakketten, vormen de volledige overeenkomst tussen u en Studio Thielman met betrekking tot het gebruik van onze diensten en vervangen alle eerdere overeenkomsten en afspraken. Bij tegenstrijdigheid tussen deze algemene voorwaarden en een projectspecifieke overeenkomst of een dienstenpakket, heeft de projectspecifieke overeenkomst of het dienstenpakket voorrang.',
       },
     ],
   },

@@ -8,7 +8,7 @@ export const termsSectionsEn: LegalSection[] = [
         kind: 'ps',
         texts: [
           'By accessing or using the services of Studio Thielman ("we," "our," or "us"), you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our services.',
-          'These terms apply to all services provided by Studio Thielman, including but not limited to web design, web development, branding, and digital marketing services.',
+          'These terms apply to all services provided by Studio Thielman, including but not limited to web design, web development, branding, digital marketing, AI assistants, and automations.',
         ],
       },
     ],
@@ -34,7 +34,7 @@ export const termsSectionsEn: LegalSection[] = [
       {
         kind: 'ps',
         texts: [
-          'We provide web design, web development, branding, and digital marketing services as described on our website. Service details, timelines, and deliverables will be specified in individual project agreements or service packages.',
+          'We provide web design, web development, branding, digital marketing, AI assistants, and automations as described on our website. Service details, timelines, and deliverables will be specified in individual project agreements or service packages.',
           'We reserve the right to modify, suspend, or discontinue any service at any time with reasonable notice.',
         ],
       },
@@ -50,18 +50,19 @@ export const termsSectionsEn: LegalSection[] = [
       {
         kind: 'ul',
         items: [
-          'For one-time projects: [To be specified - e.g., 50% deposit upon agreement, 50% upon completion]',
+          'For one-time projects: 50% deposit upon order and 50% upon delivery',
           'For monthly packages: Payment is due monthly in advance',
+          'Invoices are payable within 14 days of the invoice date',
           'All prices are in EUR',
         ],
       },
       {
         kind: 'p',
-        text: '<strong>Late Payment:</strong> If payment is not received within [X] days of the due date, we reserve the right to suspend services until payment is received. Late payments may incur interest charges as permitted by Belgian law.',
+        text: '<strong>Late Payment:</strong> If payment is not received by the due date, we will send a written reminder. If payment remains outstanding after that reminder, statutory interest is due under the Belgian Law of 2 August 2002 on combating late payment in commercial transactions, plus the fixed statutory recovery fee. We reserve the right to suspend services until the outstanding amounts have been received.',
       },
       {
         kind: 'p',
-        text: '<strong>Refunds:</strong> [To be specified - e.g., Refunds are available within 14 days of service commencement if services have not yet been delivered. Once work has begun, refunds are at our discretion.]',
+        text: '<strong>Refunds:</strong> Deposits are non-refundable once work has started. No refunds are given for work already delivered or for months of a monthly package that have already started.',
       },
     ],
   },
@@ -98,7 +99,7 @@ export const termsSectionsEn: LegalSection[] = [
       },
       {
         kind: 'p',
-        text: '<strong>Work Product:</strong> Upon full payment, ownership of the final deliverables (website, designs, code) transfers to you. We retain the right to:',
+        text: '<strong>Work Product:</strong> Upon full payment, ownership of the final deliverables for websites, branding, and design (including the related code) transfers to you. We retain the right to:',
       },
       {
         kind: 'ul',
@@ -107,6 +108,10 @@ export const termsSectionsEn: LegalSection[] = [
           'Retain copies for our records',
           'Use any pre-existing code, templates, or tools we own',
         ],
+      },
+      {
+        kind: 'p',
+        text: '<strong>AI assistants, automations, and managed software:</strong> For AI assistants, automations, and other managed software or subscriptions, an exception to the rule above applies where a quote or project-specific agreement so provides. Studio Thielman then retains ownership of the software, configuration, and reusable components. You receive a right of use for the duration of the agreement. Your data always remains yours. Project-specific agreements take priority, as set out in article 15.',
       },
       {
         kind: 'p',
@@ -163,8 +168,8 @@ export const termsSectionsEn: LegalSection[] = [
       {
         kind: 'ul',
         items: [
-          'For monthly packages: [To be specified - e.g., 30 days written notice required]',
-          'For one-time projects: [To be specified - e.g., Cancellation after work has begun will result in payment for work completed]',
+          'For monthly packages: cancellation in writing with one month\'s notice, effective at the end of a calendar month, unless a project-specific agreement sets a minimum term',
+          'For one-time projects: if the client cancels after work has started, the work done so far is invoiced and the deposit is kept',
           'No refunds for services already delivered',
         ],
       },
@@ -247,7 +252,7 @@ export const termsSectionsEn: LegalSection[] = [
     blocks: [
       {
         kind: 'p',
-        text: 'These Terms of Service, together with any project-specific agreements or service packages, constitute the entire agreement between you and Studio Thielman regarding the use of our services and supersede all prior agreements and understandings.',
+        text: 'These Terms of Service, together with any project-specific agreements or service packages, constitute the entire agreement between you and Studio Thielman regarding the use of our services and supersede all prior agreements and understandings. If these terms conflict with a project-specific agreement or service package, the project-specific agreement or service package prevails.',
       },
     ],
   },
