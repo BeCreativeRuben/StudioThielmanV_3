@@ -12,7 +12,7 @@ export const legalNl = {
   },
   terms: {
     title: 'Algemene voorwaarden',
-    lastUpdated: 'Laatst bijgewerkt: januari 2026',
+    lastUpdated: 'Laatst bijgewerkt: december 2026',
     intro: 'Lees deze voorwaarden zorgvuldig door voordat je onze diensten gebruikt.',
     sections: termsSectionsNl,
   },

@@ -12,7 +12,7 @@ export const legalEn = {
   },
   terms: {
     title: 'Terms of Service',
-    lastUpdated: 'Last updated: January 2026',
+    lastUpdated: 'Last updated: December 2026',
     intro: 'Please read these terms carefully before using our services.',
     sections: termsSectionsEn,
   },
